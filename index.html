@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="application-version" content="0.1.4">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#061444">
+  <title>Ёлки-квиз — новогодняя игра для компании</title>
+  <link rel="icon" href="assets/topic-0.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
+  <script defer src="game.js"></script>
+  <script defer src="audience.js"></script>
+  <script defer src="phones.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="lights">
+    <button id="practice" aria-label="Тест" title="Тест"></button>
+  </div>
+  <aside id="save-warning" role="alert" hidden></aside>
+  <main>
+    <header>
+      <div class="tools">
+        <button class="tool people" id="players" data-icon="people"><span>Игроки</span></button>
+        <button class="tool people" id="change" hidden></button>
+      </div>
+      <h1><img src="assets/logo.webp" alt="Ёлки-квиз"></h1>
+      <div class="tools">
+        <button class="tool" id="tv" data-icon="tv" aria-label="Два экрана" title="Два экрана" aria-haspopup="dialog"></button>
+        <button class="tool" id="surprise-menu" data-icon="present" aria-label="Сюрпризы" aria-haspopup="dialog"></button>
+        <button class="tool" id="music" aria-label="Музыка"></button>
+        <button class="tool" id="sound" aria-label="Звук"></button>
+        <button class="tool" id="fullscreen" data-icon="expand" aria-label="На весь экран"></button>
+        <button class="tool" id="settings" data-icon="gear" aria-label="Настройки"></button>
+      </div>
+    </header>
+    <section id="setup" aria-labelledby="setup-title">
+      <div id="play-options">
+        <div class="screen-options">
+          <button id="shared-screen">Один общий экран</button>
+          <button id="two-screens">Ноутбук ведущего и телевизор</button>
+        </div>
+        <div class="screen-options">
+          <button id="voice">Вслух</button>
+          <button id="mobile">Кнопкой на телефоне</button>
+        </div>
+        <p id="setup-rules"></p>
+        <button class="secondary" id="setup-help">Правила партии</button>
+      </div>
+      <div class="pack-heading">
+        <h2 id="setup-title">Первый набор</h2>
+        <div class="pack-length">
+          <label for="pack-count">Наборов в игре</label>
+          <div class="stepper">
+            <button id="fewer" aria-label="На один набор меньше">−</button>
+            <select id="pack-count"></select>
+            <button id="more" aria-label="На один набор больше" data-icon="plus"></button>
+          </div>
+        </div>
+        <div class="pack-links">
+          <button id="choose-packs" aria-haspopup="dialog" data-icon="grid">Все наборы</button>
+        </div>
+      </div>
+      <div id="packs" role="group" aria-labelledby="setup-title"></div>
+      <div id="plan" aria-live="polite" hidden></div>
+      <div class="topic-heading">
+        <div class="topic-actions">
+          <h2 id="topics-title">Темы <span id="selected-count" aria-live="polite"></span></h2>
+          <button id="add-topic" data-icon="plus" aria-haspopup="dialog">Добавить тему</button>
+        </div>
+        <div class="selectors">
+          <button id="mix" data-icon="shuffle">Случайные 7</button>
+          <button id="all">Выбрать все</button>
+          <button id="none">Снять все</button>
+        </div>
+      </div>
+      <div id="themes" role="group" aria-labelledby="topics-title"></div>
+      <div id="custom-themes" role="group" aria-label="Мои темы" hidden></div>
+      <button id="setup-players" class="secondary" hidden aria-haspopup="dialog"></button>
+      <div class="preparation">
+        <button id="rehearsal" class="secondary" data-icon="tv">Репетиция</button>
+        <button id="plan-time" class="secondary" data-icon="time">Подобрать по времени</button>
+      </div>
+      <div class="launch">
+        <button class="secondary" id="resume" hidden>Вернуться к игре</button>
+        <button class="primary" id="start" data-icon="play"><span>Начать игру</span><span id="amount"></span></button>
+      </div>
+      <div id="duration"></div>
+    </section>
+    <div id="playfield" hidden>
+      <div class="board-tools">
+        <button id="party-rules" class="secondary">Правила партии</button>
+        <button id="deferred" class="secondary" hidden></button>
+        <button id="board-size" class="secondary" hidden></button>
+        <button id="board-prev" class="secondary" aria-label="Предыдущая страница" hidden>‹</button>
+        <span id="board-page" hidden></span>
+        <button id="board-next" class="secondary" aria-label="Следующая страница" hidden>›</button>
+        <button id="break" class="secondary" data-icon="pause">Перерыв</button>
+        <span id="forecast" role="status" hidden></span>
+        <button id="board-powers" class="secondary" aria-haspopup="dialog" hidden>⚡ Суперспособности</button>
+        <div id="turn" hidden>
+          <div id="chooser" role="status"></div>
+          <button id="change-chooser" aria-haspopup="dialog" data-icon="down">Сменить игрока</button>
+        </div>
+      </div>
+      <section id="board" aria-label="Темы и стоимость вопросов"></section>
+      <div id="score-caption"><span id="score-type">За раунд</span>
+        <button id="total-score" class="secondary" hidden>Общий счёт</button>
+        <span id="round-note" role="status" hidden></span>
+      </div>
+      <section id="scores" aria-label="Очки за раунд"></section>
+      <footer>
+        <div class="bar">
+          <button id="undo" data-icon="undo" disabled><span>Отменить ход</span></button>
+          <button id="random" data-icon="shuffle">Случайный вопрос</button>
+          <button id="time" aria-label="Таймер"></button>
+        </div>
+      </footer>
+    </div>
+  </main>
+  <dialog id="modal" aria-labelledby="heading"></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Для игры включите JavaScript в браузере.</noscript>
+</body>
+</html>

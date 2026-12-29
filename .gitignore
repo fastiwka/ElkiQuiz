@@ -1,0 +1,14 @@
+node_modules/
+.quiz-build.json
+
+release/
+release-info.json
+
+.DS_Store
+.mask-*/
+/Ёлки-квиз.html
+/Ёлки-квиз.zip
+
+# Фиксированный набор из ElkiQuiz-Media
+/assets/
+/.assemble-*/

@@ -1,0 +1,225 @@
+{
+  "topic": "Угадай по звуку",
+  "questions": [
+    {
+      "used": true,
+      "q": "Что за звук в финале? В комнате.",
+      "a": "Двигают дверь",
+      "fact": "Слышно движение двери.",
+      "audio": "quiz-hear-extra79.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_door_04.ogg"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? В бутылке.",
+      "a": "Булькает густая жидкость",
+      "fact": "Густая жидкость вытекает из горлышка.",
+      "audio": "quiz-hear-extra80.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Bottle%20Plops%20%28Apr%202021%29/Plop%20-%20Viscous%201.wav"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? На кухне.",
+      "a": "Вышел воздух из бутылки",
+      "fact": "Слышен воздух в горлышке.",
+      "audio": "quiz-hear-extra81.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Bottle%20Plops%20%28Apr%202021%29/Plop%20-%20Wheeze%201.wav"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? Листы бумаги.",
+      "a": "Быстро листают книгу",
+      "fact": "Слышны шелестящие страницы.",
+      "audio": "quiz-hear-extra82.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/BB_2HTC%20Samples%20Vol%204/Weird/2023-03-07%20Geomorphology%20-%20Riffle%20Build.wav"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? В столярной мастерской.",
+      "a": "Качнули гибкое полотно пилы",
+      "fact": "Вибрирует полотно ручной пилы.",
+      "audio": "quiz-hear-extra83.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Japanese%20Pull%20Saw%20%28Oct%202021%29/Wobble%2004.wav"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? На кухонной доске.",
+      "a": "Скребут зубчатым ножом",
+      "fact": "Зубцы ножа скользят по поверхности.",
+      "audio": "quiz-hear-extra84.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/Micro%20Pack%20-%20Kitchen%20Knives/Serrated%20Knife%20-%20Scrape%204.wav"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? На устройстве.",
+      "a": "Нажали кнопку",
+      "fact": "Сработала кнопка.",
+      "audio": "quiz-hear-extra85.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Keyboard%20Sounds%20%28Mar%202021%29/Button%20-%20Push%202.wav"
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? У панели.",
+      "a": "Переключили тумблер",
+      "fact": "Щёлкнул переключатель.",
+      "audio": "quiz-hear-extra86.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Keyboard%20Sounds%20%28Mar%202021%29/Model%20D%20-%20Switch%203.wav"
+    },
+    {
+      "used": true,
+      "q": "Что щёлкнуло в момент съёмки портрета?",
+      "a": "Затвор фотоаппарата",
+      "fact": "Так срабатывает затвор при съёмке кадра.",
+      "audio": "quiz-hear-new-1.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/jinglescript-sfx/camera-shutter.wav",
+      "aliases": [
+        "Фотоаппарат",
+        "Затвор",
+        "Камера"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что звенит у ворот, когда охранник снимает замок?",
+      "a": "Металлическая цепь",
+      "fact": "Звенья цепи ударяются друг о друга.",
+      "audio": "quiz-hear-new-8.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/plinkfx/horror/chains-rattle-1.ogg",
+      "aliases": [
+        "Цепь",
+        "Цепочка"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Как дворняга предупредила хозяев о госте? Сколько раз прозвучал сигнал?",
+      "a": "Два раза гавкнула",
+      "fact": "В записи слышны два коротких лая.",
+      "audio": "quiz-hear-new-3.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/plinkfx/creature/dog-bark-1.ogg",
+      "aliases": [
+        "Дважды",
+        "Два",
+        "Два раза",
+        "Дважды гавкнула",
+        "Два лая",
+        "Два раза залаяла"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что за сигнал прозвучал перед отправлением состава со станции?",
+      "a": "Гудок поезда",
+      "fact": "Длинный гудок предупреждает о движении поезда.",
+      "audio": "quiz-hear-new-6.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/MMRetroArcadeSoundsPack1_0_5/Vehicles/ogg/TrainWhistle1.ogg",
+      "aliases": [
+        "Гудок паровоза",
+        "Свисток поезда",
+        "Свисток паровоза",
+        "Гудок"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что упало на твёрдый пол возле кассы и со звоном покатилось?",
+      "a": "Монета",
+      "fact": "После удара о поверхность монета издаёт затихающий звон.",
+      "audio": "quiz-hear-new-4.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/jinglescript-sfx/coin-drop.wav",
+      "aliases": [
+        "Монетка",
+        "Упала монета"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что за звук в финале? У аптечки.",
+      "a": "Гремит флакон с таблетками",
+      "fact": "Таблетки перекатываются внутри.",
+      "audio": "quiz-hear-extra92.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Pill%20Bottles%20%28Jun%202021%29/Allergies%20-%20Roll%202.wav"
+    },
+    {
+      "used": true,
+      "q": "Как меняется высота звука, когда мастер качнул гибкое полотно пилы? От низкого к высокому или наоборот?",
+      "a": "Звук становится выше",
+      "fact": "По мере колебаний тон поднимается.",
+      "audio": "quiz-hear-extra93.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Slide%20Whistle%20%28Aug%202021%29/Wobble%20Rise.wav",
+      "aliases": [
+        "Выше",
+        "Повышается",
+        "От низкого к высокому",
+        "Поднимается"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что делают с доской в мастерской? Слышны движения инструмента вперёд и назад.",
+      "a": "Пилят доску",
+      "fact": "Зубья пилы скользят по древесине при каждом проходе.",
+      "audio": "quiz-hear-new-12.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/30-cc0-sfx-loops/saw.ogg",
+      "aliases": [
+        "Пилят",
+        "Пилят дерево",
+        "Распиливают доску",
+        "Работают пилой"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Какой инструмент с двумя лезвиями сработал в мастерской портного?",
+      "a": "Ножницы",
+      "fact": "Лезвия ножниц смыкаются с характерным звуком.",
+      "audio": "quiz-hear-new-9.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Smol%20Mechanisms%20%28May%202021%29/Jagged%20Scissors%201.wav",
+      "aliases": [
+        "Щёлкнули ножницами",
+        "Ножницами"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что случилось с хрупкой посудой, когда она упала с полки?",
+      "a": "Разбилось стекло",
+      "fact": "После удара слышен звон нескольких осколков.",
+      "audio": "quiz-hear-new-16.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/75-cc0-breaking-falling-hit-sfx/bfh1_glass_breaking_06.ogg",
+      "aliases": [
+        "Разбился стакан",
+        "Разбилась посуда",
+        "Разбилось",
+        "Разбилась чашка"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Что за сигнал подала машина экстренной службы?",
+      "a": "Сирена",
+      "fact": "Сирена предупреждает участников движения о приближении спецтранспорта.",
+      "audio": "quiz-hear-new-7.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/plinkfx/alert/siren-1.ogg",
+      "aliases": [
+        "Включили сирену",
+        "Сигнал сирены"
+      ]
+    },
+    {
+      "used": true,
+      "q": "Куда движется тон металлического звука в конце записи — вверх или вниз?",
+      "a": "Вниз",
+      "fact": "В конце записи высота тона снижается.",
+      "audio": "quiz-hear-extra98.mp3",
+      "source": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/sounds/lavender-cc0-sounds/bb%20-%20Slide%20Whistle%20%28Aug%202021%29/Wobble%20Drop.wav",
+      "aliases": [
+        "Понижается",
+        "Снижается",
+        "Становится ниже",
+        "Ниже",
+        "Вниз по тону"
+      ]
+    }
+  ]
+}

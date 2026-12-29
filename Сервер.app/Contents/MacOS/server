@@ -1,0 +1,11 @@
+#!/bin/zsh
+cd -P -- "$(dirname "$0")/../../.." || exit 1
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+if ! command -v node >/dev/null && [[ -x /Applications/ChatGPT.app/Contents/Resources/node ]]; then
+  export PATH="/Applications/ChatGPT.app/Contents/Resources:$PATH"
+fi
+if ! python3 -c 'import tkinter' 2>/dev/null; then
+  osascript -e 'display alert "Для окна сервера установите Python 3 с сайта python.org"'
+  exit 1
+fi
+exec python3 server.pyw

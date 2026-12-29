@@ -1,0 +1,4404 @@
+{
+  "topic": "Что на фото?",
+  "icon": "📷",
+  "packs": [
+    [
+      {
+        "used": true,
+        "q": "Какое блюдо на фотографии?",
+        "a": "Оливье",
+        "fact": "Полный кадр — оливье.",
+        "picture": "quiz-oldf06.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "aliases": [
+          "Салат оливье"
+        ]
+      },
+      {
+        "used": true,
+        "q": "Что попало в кадр?",
+        "a": "Ёлка",
+        "fact": "Полный кадр — ёлка.",
+        "picture": "quiz-t63.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Москва",
+        "fact": "Полный кадр — москва.",
+        "picture": "quiz-g42.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Греческий салат",
+        "fact": "Полный кадр — греческий салат.",
+        "picture": "quiz-f66.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG"
+      },
+      {
+        "used": true,
+        "q": "Какое блюдо на фотографии?",
+        "a": "Драники",
+        "fact": "Полный кадр — драники.",
+        "picture": "quiz-t67.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Latkas.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Ёж",
+        "fact": "Полный кадр — ёж.",
+        "picture": "quiz-a24.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Igel.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Тадж-Махал",
+        "fact": "Полный кадр — тадж-махал.",
+        "picture": "quiz-g17.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_%28Edited%29.jpeg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Броненосец",
+        "fact": "Полный кадр — броненосец.",
+        "picture": "quiz-a16.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nine-banded_Armadillo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Носки",
+        "fact": "Полный кадр — носки.",
+        "picture": "quiz-d42.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пресс для чеснока",
+        "fact": "Полный кадр — пресс для чеснока.",
+        "picture": "quiz-detail162.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Garlic_Press_and_Garlic.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Пармезан",
+        "fact": "Полный кадр — пармезан.",
+        "picture": "quiz-f53.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano%2C_Italien%2C_Europ%C3%A4ische_Union.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Бангкок",
+        "fact": "Полный кадр — бангкок.",
+        "picture": "quiz-z09.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_%2833536795515%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Хинкали",
+        "fact": "Полный кадр — хинкали.",
+        "picture": "quiz-f67.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Khinkali%2C_Restaurant_Aragvi.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Будапешт",
+        "fact": "Полный кадр — будапешт.",
+        "picture": "quiz-g25.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Капибара",
+        "fact": "Полный кадр — капибара.",
+        "picture": "quiz-a63.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Орхидея",
+        "fact": "Полный кадр — орхидея.",
+        "picture": "quiz-detail350.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Himantoglossum_hircinum_028_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Бензопила",
+        "fact": "Полный кадр — бензопила.",
+        "picture": "quiz-detail92.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Electric-chainsaw.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что попало в кадр?",
+        "a": "Прялка",
+        "fact": "Полный кадр — прялка.",
+        "picture": "quiz-t70.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Elderlyspinnera.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Ожерелье",
+        "fact": "Полный кадр — ожерелье.",
+        "picture": "quiz-detail124.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Necklace_%28drawing%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Капуста",
+        "fact": "Полный кадр — капуста.",
+        "picture": "quiz-f47.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cabbage_and_cross_section_on_white.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Утюг",
+        "fact": "Полный кадр — утюг.",
+        "picture": "quiz-d34.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Рио-де-Жанейро",
+        "fact": "Полный кадр — рио-де-жанейро.",
+        "picture": "quiz-g20.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Хомяк",
+        "fact": "Полный кадр — хомяк.",
+        "picture": "quiz-detail334.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Campbells_dwarf.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пожарный гидрант",
+        "fact": "Полный кадр — пожарный гидрант.",
+        "picture": "quiz-detail424.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Downtown_Charlottesville_fire_hydrant.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Кошка",
+        "fact": "Полный кадр — кошка.",
+        "picture": "quiz-detail336.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скамейка",
+        "fact": "На снимке — скамейка.",
+        "picture": "quiz-detail428.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_bench_001.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пожарная машина",
+        "fact": "Полный кадр — пожарная машина.",
+        "picture": "quiz-detail398.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Воздушные шары",
+        "fact": "Полный кадр — воздушные шары.",
+        "picture": "quiz-detail374.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Congrats_bqt.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Наан",
+        "fact": "Полный кадр — наан.",
+        "picture": "quiz-f07.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg"
+      },
+      {
+        "used": true,
+        "q": "Назовите марку и модель автомобиля.",
+        "a": "Volkswagen Golf",
+        "fact": "Полный кадр — volkswagen golf.",
+        "picture": "quiz-detail383.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Колибри",
+        "fact": "Полный кадр — колибри.",
+        "picture": "quiz-a52.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_hummingbirds_composite.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Дуб",
+        "fact": "Полный кадр — дуб.",
+        "picture": "quiz-detail360.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скрипка",
+        "fact": "Полный кадр — скрипка.",
+        "picture": "quiz-detail7.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Violin_VL100.png"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Борщ",
+        "fact": "Полный кадр — борщ.",
+        "picture": "quiz-f04.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Петух",
+        "fact": "Полный кадр — петух.",
+        "picture": "quiz-detail290.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Рождественский носок",
+        "fact": "Полный кадр — рождественский носок.",
+        "picture": "quiz-detail378.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Stuffed_Stocking_%2811958233475%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Ремень",
+        "fact": "Полный кадр — ремень.",
+        "picture": "quiz-d59.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Germany_Belt-and-Buckle-02.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Садовый шланг",
+        "fact": "Полный кадр — садовый шланг.",
+        "picture": "quiz-detail104.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Garden_hose.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Рысь",
+        "fact": "Полный кадр — рысь.",
+        "picture": "quiz-a12.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за игра?",
+        "a": "Игральные кости",
+        "fact": "Полный кадр — игральные кости.",
+        "picture": "quiz-detail75.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:6sided_dice_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Утконос",
+        "fact": "Полный кадр — утконос.",
+        "picture": "quiz-platypus.jpg",
+        "zoom": 7,
+        "focus": "56% 48%"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Гейзерная кофеварка",
+        "fact": "Полный кадр — гейзерная кофеварка.",
+        "picture": "quiz-detail150.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Moka_Express_Bialetti.png"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Венок",
+        "fact": "Полный кадр — венок.",
+        "picture": "quiz-detail377.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Christmas_Wreath_-_geograph.org.uk_-_639554.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Тромбон",
+        "fact": "Полный кадр — тромбон.",
+        "picture": "quiz-detail18.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:TriggerTrombone.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Старинная стиральная машина",
+        "fact": "Полный кадр — старинная стиральная машина.",
+        "picture": "quiz-washer.jpg",
+        "zoom": 5,
+        "focus": "58% 55%"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Летяга",
+        "fact": "Полный кадр — летяга.",
+        "picture": "quiz-a57.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Glaucomys_sabrinus_248041903_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что попало в кадр?",
+        "a": "Верба",
+        "fact": "Полный кадр — верба.",
+        "picture": "quiz-t68.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Salix_caprea_02.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Колесо обозрения",
+        "fact": "Полный кадр — колесо обозрения.",
+        "picture": "quiz-detail414.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ain_Dubai_View.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Горностай",
+        "fact": "Полный кадр — горностай.",
+        "picture": "quiz-a22.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:R%C3%B8yskatt_%28Mustela_erminea_erminea%29%2C_Lista%2C_Norway.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скутер",
+        "fact": "Полный кадр — скутер.",
+        "picture": "quiz-detail397.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Aerox_2011_.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Караван верблюдов",
+        "fact": "Полный кадр — караван верблюдов.",
+        "picture": "quiz-detail311.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Camels_on_the_way_to_Catalca%2C_1912.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Папоротник",
+        "fact": "Полный кадр — папоротник.",
+        "picture": "quiz-detail355.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Harts_Tongue_Fern_on_the_Great_Orme_-_geograph.org.uk_-_345785.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Песочные часы",
+        "fact": "Полный кадр — песочные часы.",
+        "picture": "quiz-detail42.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Морж",
+        "fact": "Полный кадр — морж.",
+        "picture": "quiz-a64.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Огурец",
+        "fact": "Полный кадр — огурец.",
+        "picture": "quiz-f55.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Термометр",
+        "fact": "Полный кадр — термометр.",
+        "picture": "quiz-d39.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercury_Thermometer.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Хлебница",
+        "fact": "Полный кадр — хлебница.",
+        "picture": "quiz-d57.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Breadbox.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Белый аист",
+        "fact": "Полный кадр — белый аист.",
+        "picture": "quiz-a66.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Stork.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Солнечная батарея",
+        "fact": "Полный кадр — солнечная батарея.",
+        "picture": "quiz-detail421.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Photovoltaik_Dachanlage_Hannover_-_Schwarze_Heide_-_1_MW.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Банджо",
+        "fact": "Полный кадр — банджо.",
+        "picture": "quiz-detail26.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Banjo.png"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Пельмени",
+        "fact": "Полный кадр — пельмени.",
+        "picture": "quiz-f23.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Бирьяни",
+        "fact": "Полный кадр — бирьяни.",
+        "picture": "quiz-f28.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Костёр",
+        "fact": "На снимке — костёр.",
+        "picture": "quiz-detail432.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Campfire_Pinecone.png"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Наушники",
+        "fact": "Полный кадр — наушники.",
+        "picture": "quiz-d32.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Косатка",
+        "fact": "Полный кадр — косатка.",
+        "picture": "quiz-detail278.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Orca_2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Список покупок",
+        "fact": "Полный кадр — список покупок.",
+        "picture": "quiz-d46.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_shopping_list.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Часы с кукушкой",
+        "fact": "На снимке — часы с кукушкой.",
+        "picture": "quiz-detail438.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Du200613.png"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Лягушка",
+        "fact": "Полный кадр — лягушка.",
+        "picture": "quiz-detail305.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_%2849661076226%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Назовите марку и модель автомобиля.",
+        "a": "Mini Cooper",
+        "fact": "Полный кадр — mini cooper.",
+        "picture": "quiz-detail384.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:1962_Morris_Mini_Cooper_1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Хоккайдо",
+        "fact": "Полный кадр — хоккайдо.",
+        "picture": "quiz-g43.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:140829_Ichiko_of_Shiretoko_Goko_Lakes_Hokkaido_Japan01s5.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Белград",
+        "fact": "Полный кадр — белград.",
+        "picture": "quiz-g48.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Розетка",
+        "fact": "Полный кадр — розетка.",
+        "picture": "quiz-d47.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:French-power-socket.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Имбирный пряник",
+        "fact": "Полный кадр — имбирный пряник.",
+        "picture": "quiz-detail381.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Gingerbread_men.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Клафути",
+        "fact": "Полный кадр — клафути.",
+        "picture": "quiz-f24.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Millats.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что попало в кадр?",
+        "a": "Самовар",
+        "fact": "Полный кадр — самовар.",
+        "picture": "quiz-t65.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Fomin_samovar.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Зимородок",
+        "fact": "Полный кадр — зимородок.",
+        "picture": "quiz-a49.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Песец",
+        "fact": "Полный кадр — песец.",
+        "picture": "quiz-a32.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Матрёшка",
+        "fact": "На снимке — матрёшка.",
+        "picture": "quiz-detail440.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Назовите пряность.",
+        "a": "Лавровый лист",
+        "fact": "Полный кадр — лавровый лист.",
+        "picture": "quiz-f68.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bay_Leaves.JPG"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Стамбул",
+        "fact": "Полный кадр — стамбул.",
+        "picture": "quiz-g41.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Мадрид",
+        "fact": "Полный кадр — мадрид.",
+        "picture": "quiz-g53.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Бонго",
+        "fact": "Полный кадр — бонго.",
+        "picture": "quiz-detail29.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bongos_Meinl_HB100-NT.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Калан",
+        "fact": "Полный кадр — калан.",
+        "picture": "quiz-a62.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Трубкозуб",
+        "fact": "Полный кадр — трубкозуб.",
+        "picture": "quiz-a37.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Orycteropus_afer_175359469.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Чиабатта",
+        "fact": "Полный кадр — чиабатта.",
+        "picture": "quiz-f61.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ciabatta_cut.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Одеяло",
+        "fact": "Полный кадр — одеяло.",
+        "picture": "quiz-d26.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cutecathaha.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Санкт-Петербург",
+        "fact": "Полный кадр — санкт-петербург.",
+        "picture": "quiz-g47.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Карандаш",
+        "fact": "Полный кадр — карандаш.",
+        "picture": "quiz-detail67.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pencils_hb.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Фалафель",
+        "fact": "Полный кадр — фалафель.",
+        "picture": "quiz-f69.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Гёдза",
+        "fact": "Полный кадр — гёдза.",
+        "picture": "quiz-f11.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Таллин",
+        "fact": "Полный кадр — таллин.",
+        "picture": "quiz-g50.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Raekoja_plats_at_night.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Рожок для обуви",
+        "fact": "Полный кадр — рожок для обуви.",
+        "picture": "quiz-d15.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Shoehorn-800.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Цикада",
+        "fact": "Полный кадр — цикада.",
+        "picture": "quiz-a07.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cicada_-_Neotibicen_linnei%2C_Woodbridge%2C_Virginia.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Балетные туфли",
+        "fact": "На снимке — балетные туфли.",
+        "picture": "quiz-detail441.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ballet_shoes_in_fifth_position.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Теннисная ракетка",
+        "fact": "На снимке — теннисная ракетка.",
+        "picture": "quiz-detail444.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Squash-racquet-and-ball.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Палатки",
+        "fact": "Полный кадр — палатки.",
+        "picture": "quiz-detail431.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tents.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Колодец",
+        "fact": "Полный кадр — колодец.",
+        "picture": "quiz-v66.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Traditional_Well-Kerala.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Подарок",
+        "fact": "Полный кадр — подарок.",
+        "picture": "quiz-detail373.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_%28ubt%29.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скалка",
+        "fact": "Полный кадр — скалка.",
+        "picture": "quiz-detail154.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chapaticooking.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Волан",
+        "fact": "На снимке — волан.",
+        "picture": "quiz-detail445.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Shuttlecocks_Yonex_Aerosensa_20.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Почтовый ящик",
+        "fact": "Полный кадр — почтовый ящик.",
+        "picture": "quiz-detail426.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Letterbox_Bourdon.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Гамак",
+        "fact": "Полный кадр — гамак.",
+        "picture": "quiz-detail430.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Hammock11.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кроссовок",
+        "fact": "Полный кадр — кроссовок.",
+        "picture": "quiz-detail118.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:EVD-tenis-050.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Муравьед",
+        "fact": "Полный кадр — муравьед.",
+        "picture": "quiz-a21.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tamandu%C3%A1-bandeira_no_Parque_Nacional_da_Serra_da_Canastra_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Погреб",
+        "fact": "Полный кадр — погреб.",
+        "picture": "quiz-v71.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:CCC_Camp_BR-83_North_Platte_Project%2C_Veteran%2C_Wyoming%2C_%22Experimental_Plots%22%2C_vegetables_stored_in_root_cellar._-_NARA_-_293597.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Тыква",
+        "fact": "Полный кадр — тыква.",
+        "picture": "quiz-detail210.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pumpkin2007.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Мяч для регби",
+        "fact": "На снимке — мяч для регби.",
+        "picture": "quiz-detail450.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lions_signed_ball.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Куба",
+        "fact": "Полный кадр — куба.",
+        "picture": "quiz-g10.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Мишура",
+        "fact": "Полный кадр — мишура.",
+        "picture": "quiz-detail380.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Wraxall_2014_MMB_07_Christmas_Tree.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Гантель",
+        "fact": "На снимке — гантель.",
+        "picture": "quiz-detail451.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:TwoDumbbells.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Мерный стакан",
+        "fact": "Полный кадр — мерный стакан.",
+        "picture": "quiz-d16.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Simple_Measuring_Cup.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Гиря",
+        "fact": "На снимке — гиря.",
+        "picture": "quiz-detail452.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Competition_kettlebell_16_kilo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Грабли",
+        "fact": "Полный кадр — грабли.",
+        "picture": "quiz-tool65.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Wooden_hay_rake_%28hand_tool%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Парусник",
+        "fact": "Полный кадр — парусник.",
+        "picture": "quiz-detail405.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Segelboot_Bodensee_Mainau_%28Foto_Hilarmont%29.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Виолончель",
+        "fact": "Полный кадр — виолончель.",
+        "picture": "quiz-detail16.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cello_front_side.png"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Кактус",
+        "fact": "Полный кадр — кактус.",
+        "picture": "quiz-detail353.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cardon_Pachycereus_pringlei.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Сиднейский оперный театр",
+        "fact": "Полный кадр — сиднейский оперный театр.",
+        "picture": "quiz-g21.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Светофор",
+        "fact": "Полный кадр — светофор.",
+        "picture": "quiz-detail423.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Бенгальский огонь",
+        "fact": "Полный кадр — бенгальский огонь.",
+        "picture": "quiz-detail372.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Christmas_baubles_and_sparkler_%2802%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Заварочный чайник",
+        "fact": "Полный кадр — заварочный чайник.",
+        "picture": "quiz-detail4.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_tea_pot_cropped.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Шайба",
+        "fact": "На снимке — шайба.",
+        "picture": "quiz-detail457.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_-_2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Прихватки",
+        "fact": "Полный кадр — прихватки.",
+        "picture": "quiz-d38.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Oven_gloves_in_use.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Мотоцикл",
+        "fact": "Полный кадр — мотоцикл.",
+        "picture": "quiz-detail396.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Istockphoto-114285168-612x612.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Фехтование",
+        "fact": "На снимке — фехтование.",
+        "picture": "quiz-detail459.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Final_Trophee_Monal_2012_n08.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Будильник",
+        "fact": "Полный кадр — будильник.",
+        "picture": "quiz-d62.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Липкий ролик",
+        "fact": "Полный кадр — липкий ролик.",
+        "picture": "quiz-d24.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lint_remover.png"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Волк",
+        "fact": "Полный кадр — волк.",
+        "picture": "quiz-detail319.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Desert_wolf_1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Серп",
+        "fact": "Полный кадр — серп.",
+        "picture": "quiz-tool64.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sickle_2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Африканский слон",
+        "fact": "Полный кадр — африканский слон.",
+        "picture": "quiz-a69.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Такса",
+        "fact": "Полный кадр — такса.",
+        "picture": "quiz-detail338.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Солонка",
+        "fact": "Полный кадр — солонка.",
+        "picture": "quiz-d31.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Salt%2C_sugar_and_pepper_shakers.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Овцебык",
+        "fact": "Полный кадр — овцебык.",
+        "picture": "quiz-a26.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Muskox_%28Ovibos_moschatus%29_male_Dovrefjell_4.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Чуррос",
+        "fact": "Полный кадр — чуррос.",
+        "picture": "quiz-f50.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_%2827343655726%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Английская булавка",
+        "fact": "Полный кадр — английская булавка.",
+        "picture": "quiz-detail62.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Safety_Pin.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Сувлаки",
+        "fact": "Полный кадр — сувлаки.",
+        "picture": "quiz-f48.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Лаваш",
+        "fact": "Полный кадр — лаваш.",
+        "picture": "quiz-f19.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pan_armenio_en_el_mercado_de_Yerevan.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Стрельба из лука",
+        "fact": "На снимке — стрельба из лука.",
+        "picture": "quiz-detail461.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:ArcheryGermanyEarly1980s-2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Спасательный круг",
+        "fact": "На снимке — спасательный круг.",
+        "picture": "quiz-detail463.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ring_buoy_with_light.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Подушка",
+        "fact": "Полный кадр — подушка.",
+        "picture": "quiz-d27.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pillows_on_a_hotel_bed.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Каир",
+        "fact": "Полный кадр — каир.",
+        "picture": "quiz-g44.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Дублин",
+        "fact": "Полный кадр — дублин.",
+        "picture": "quiz-g63.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Собака",
+        "fact": "Полный кадр — собака.",
+        "picture": "quiz-detail337.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Вареники",
+        "fact": "Полный кадр — вареники.",
+        "picture": "quiz-oldf03.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Лазанья",
+        "fact": "Полный кадр — лазанья.",
+        "picture": "quiz-f46.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Дзадзики",
+        "fact": "Полный кадр — дзадзики.",
+        "picture": "quiz-f15.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Сосновая шишка",
+        "fact": "Полный кадр — сосновая шишка.",
+        "picture": "quiz-detail357.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pine_cones%2C_immature_female.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Краб",
+        "fact": "Полный кадр — краб.",
+        "picture": "quiz-detail268.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Porcellana_platycheles_millport_%28mouthparts_detail%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Золотистый ретривер",
+        "fact": "Полный кадр — золотистый ретривер.",
+        "picture": "quiz-detail342.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Белая куропатка",
+        "fact": "Полный кадр — белая куропатка.",
+        "picture": "quiz-a44.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Маска для ныряния",
+        "fact": "На снимке — маска для ныряния.",
+        "picture": "quiz-detail464.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tauchen1.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Балалайка",
+        "fact": "Полный кадр — балалайка.",
+        "picture": "quiz-detail19.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Isfl_secunda_balalaika.png"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Спасательный жилет",
+        "fact": "На снимке — спасательный жилет.",
+        "picture": "quiz-detail467.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Two_young_women_wearing_ear_protection_are_driven_to_their_volunteer_destination_via_an_air_boat.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Гепард",
+        "fact": "Полный кадр — гепард.",
+        "picture": "quiz-a02.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Набор крепежа",
+        "fact": "Полный кадр — набор крепежа.",
+        "picture": "quiz-detail94.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Screws.jpg"
+      },
+      {
+        "used": true,
+        "q": "Назовите марку и модель автомобиля.",
+        "a": "Citroën 2CV",
+        "fact": "Полный кадр — citroën 2cv.",
+        "picture": "quiz-detail387.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Кенгуру",
+        "fact": "Полный кадр — кенгуру.",
+        "picture": "quiz-detail314.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Kangur.rudy.drs.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Немецкая овчарка",
+        "fact": "Полный кадр — немецкая овчарка.",
+        "picture": "quiz-detail343.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_%2810096362833%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "София",
+        "fact": "Полный кадр — софия.",
+        "picture": "quiz-g19.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedral_Saint_Alexander_Nevsky_%2823997180108%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Назовите пряность.",
+        "a": "Ваниль",
+        "fact": "Полный кадр — ваниль.",
+        "picture": "quiz-f70.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Vanilla_planifolia_%286998639597%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Акваланг",
+        "fact": "На снимке — акваланг.",
+        "picture": "quiz-detail468.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Diver_on_the_wreck_of_the_Aster_PB182648.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Блины",
+        "fact": "Полный кадр — блины.",
+        "picture": "quiz-oldf09.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Рулетка",
+        "fact": "Полный кадр — рулетка.",
+        "picture": "quiz-d25.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tape_Measure_25%27_Klein_Tools.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Чеддер",
+        "fact": "Полный кадр — чеддер.",
+        "picture": "quiz-f49.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Якорь",
+        "fact": "Полный кадр — якорь.",
+        "picture": "quiz-detail101.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Kotwica_SS_Pozna%C5%84.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Роликовые коньки",
+        "fact": "На снимке — роликовые коньки.",
+        "picture": "quiz-detail469.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Roller-skate.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за игра?",
+        "a": "Шахматы",
+        "fact": "Полный кадр — шахматы.",
+        "picture": "quiz-detail74.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Вафли",
+        "fact": "Полный кадр — вафли.",
+        "picture": "quiz-f27.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Ветряная мельница",
+        "fact": "Полный кадр — ветряная мельница.",
+        "picture": "quiz-detail418.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:DK_Fanoe_Windmill01.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Монорельс",
+        "fact": "Полный кадр — монорельс.",
+        "picture": "quiz-detail412.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_Line_3_Monorail_Train_near_Xuetangwan_Station.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Прага",
+        "fact": "Полный кадр — прага.",
+        "picture": "quiz-oldg71.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:N%C3%A1rodn%C3%AD_divadlo_z_ostrova_1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Сито",
+        "fact": "Полный кадр — сито.",
+        "picture": "quiz-d49.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Laboratory_sieves_BMK.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Казуар",
+        "fact": "Полный кадр — казуар.",
+        "picture": "quiz-a08.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cassowary_Diversity.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Пеликан",
+        "fact": "Полный кадр — пеликан.",
+        "picture": "quiz-a14.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Анхель",
+        "fact": "Полный кадр — анхель.",
+        "picture": "quiz-g14.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:SaltoAngel1.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Комодский варан",
+        "fact": "Полный кадр — комодский варан.",
+        "picture": "quiz-a18.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Большая панда",
+        "fact": "Полный кадр — большая панда.",
+        "picture": "quiz-a04.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Тасманийский дьявол",
+        "fact": "Полный кадр — тасманийский дьявол.",
+        "picture": "quiz-a38.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Морская звезда",
+        "fact": "Полный кадр — морская звезда.",
+        "picture": "quiz-detail272.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Astropecten_aranciacus_Naxos08_1775_dett.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Сахара",
+        "fact": "Полный кадр — сахара.",
+        "picture": "quiz-z04.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sahara_real_color.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Зебра",
+        "fact": "Полный кадр — зебра.",
+        "picture": "quiz-detail310.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Plains_Zebra_Equus_quagga_cropped.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Ящерица",
+        "fact": "Полный кадр — ящерица.",
+        "picture": "quiz-olda11.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Hemidactylus_platyurus_%28Flat-tailed_House_Gecko%29_on_white_background%2C_focus_stacking.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Подкова",
+        "fact": "Полный кадр — подкова.",
+        "picture": "quiz-detail100.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Horseshoe.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Гриль",
+        "fact": "Полный кадр — гриль.",
+        "picture": "quiz-detail433.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Grilling.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Киш",
+        "fact": "Полный кадр — киш.",
+        "picture": "quiz-f34.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Quiche.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Гуакамоле",
+        "fact": "Полный кадр — гуакамоле.",
+        "picture": "quiz-f02.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Бизон",
+        "fact": "Полный кадр — бизон.",
+        "picture": "quiz-a13.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Большой каньон",
+        "fact": "Полный кадр — большой каньон.",
+        "picture": "quiz-g34.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_%28165872763%29.jpeg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Морская свинка",
+        "fact": "Полный кадр — морская свинка.",
+        "picture": "quiz-detail335.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cat_with_guinea_pigs.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Снежинка",
+        "fact": "Полный кадр — снежинка.",
+        "picture": "quiz-detail365.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bentley_Snowflake1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Одноколёсный велосипед",
+        "fact": "На снимке — одноколёсный велосипед.",
+        "picture": "quiz-detail470.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Jamesunicycle.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Воздушный змей",
+        "fact": "Полный кадр — воздушный змей.",
+        "picture": "quiz-detail79.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Kitesflying.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Пицца",
+        "fact": "Полный кадр — пицца.",
+        "picture": "quiz-f38.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Трёхколёсный велосипед",
+        "fact": "На снимке — трёхколёсный велосипед.",
+        "picture": "quiz-detail471.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:TAYLORTRIKE.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Плов",
+        "fact": "Полный кадр — плов.",
+        "picture": "quiz-oldf05.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Красная панда",
+        "fact": "Полный кадр — красная панда.",
+        "picture": "quiz-a41.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Panda_%2824986761703%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Темпура",
+        "fact": "Полный кадр — темпура.",
+        "picture": "quiz-f26.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Бри",
+        "fact": "Полный кадр — бри.",
+        "picture": "quiz-f56.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Brie_01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Велосипед-тандем",
+        "fact": "На снимке — велосипед-тандем.",
+        "picture": "quiz-detail472.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Single_speed_tandem_bicycle.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Прошутто",
+        "fact": "Полный кадр — прошутто.",
+        "picture": "quiz-f32.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma%2C_ham_producing.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Барабан",
+        "fact": "Полный кадр — барабан.",
+        "picture": "quiz-detail13.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:DrumMozartRegiment.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Тирамису",
+        "fact": "Полный кадр — тирамису.",
+        "picture": "quiz-f71.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Лупа",
+        "fact": "Полный кадр — лупа.",
+        "picture": "quiz-detail60.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Mag_glass_request.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Инвалидная коляска",
+        "fact": "На снимке — инвалидная коляска.",
+        "picture": "quiz-detail473.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Чернослив",
+        "fact": "Полный кадр — чернослив.",
+        "picture": "quiz-detail189.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Prune.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Паэлья",
+        "fact": "Полный кадр — паэлья.",
+        "picture": "quiz-paella.jpg",
+        "zoom": 3,
+        "focus": "50% 50%"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Детская коляска",
+        "fact": "На снимке — детская коляска.",
+        "picture": "quiz-detail474.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Running_with_a_baby_jogger_%28jogging_stroller%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Корзина для покупок",
+        "fact": "На снимке — корзина для покупок.",
+        "picture": "quiz-detail476.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nakupni_kosik.JPG"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Шотландия",
+        "fact": "Полный кадр — шотландия.",
+        "picture": "quiz-g39.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Skara_Brae_-_geograph.org.uk_-_3912232.jpg"
+      },
+      {
+        "used": true,
+        "q": "Назовите марку и модель автомобиля.",
+        "a": "Fiat 500",
+        "fact": "Полный кадр — fiat 500.",
+        "picture": "quiz-detail386.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кассовый аппарат",
+        "fact": "Полный кадр — кассовый аппарат.",
+        "picture": "quiz-d50.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_National_Cash_Register.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Круассан",
+        "fact": "Полный кадр — круассан.",
+        "picture": "quiz-f14.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Килиманджаро",
+        "fact": "Полный кадр — килиманджаро.",
+        "picture": "quiz-g24.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Шапка",
+        "fact": "Полный кадр — шапка.",
+        "picture": "quiz-d23.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Entrelac-hat.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Одуванчик",
+        "fact": "Полный кадр — одуванчик.",
+        "picture": "quiz-detail352.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:T_albidum01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Штрихкод",
+        "fact": "На снимке — штрихкод.",
+        "picture": "quiz-detail478.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Barcodedmail.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Напольные часы",
+        "fact": "Полный кадр — напольные часы.",
+        "picture": "quiz-detail439.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Longcase_clock.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Осёл",
+        "fact": "Полный кадр — осёл.",
+        "picture": "quiz-a51.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly%2C_North_Devon%2C_England.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Тигр",
+        "fact": "Полный кадр — тигр.",
+        "picture": "quiz-a60.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Банковская карта",
+        "fact": "На снимке — банковская карта.",
+        "picture": "quiz-detail479.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Снежный барс",
+        "fact": "Полный кадр — снежный барс.",
+        "picture": "quiz-a43.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+      },
+      {
+        "used": true,
+        "q": "Назовите марку и модель автомобиля.",
+        "a": "DeLorean DMC-12",
+        "fact": "Полный кадр — delorean dmc-12.",
+        "picture": "quiz-detail394.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Почтовая марка",
+        "fact": "На снимке — почтовая марка.",
+        "picture": "quiz-detail481.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nicaragua1_1913.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кресло-качалка",
+        "fact": "Полный кадр — кресло-качалка.",
+        "picture": "quiz-detail434.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Moravsk%C3%A1_galerie_02_-_Thonet-Mundus_k%C5%99eslo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Конверт",
+        "fact": "На снимке — конверт.",
+        "picture": "quiz-detail482.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Envelope_-_Boonville_Address-000.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Поползень",
+        "fact": "Полный кадр — поползень.",
+        "picture": "quiz-a50.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Kleiber_Sitta_europaea-0447.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Дирижабль",
+        "fact": "Полный кадр — дирижабль.",
+        "picture": "quiz-detail403.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Zeppellin_NT_amk.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Швабра",
+        "fact": "Полный кадр — швабра.",
+        "picture": "quiz-d68.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Mop%2C_three_different_mop_handles.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Паспорт",
+        "fact": "На снимке — паспорт.",
+        "picture": "quiz-detail484.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Колизей",
+        "fact": "Полный кадр — колизей.",
+        "picture": "quiz-g32.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Люстра",
+        "fact": "Полный кадр — люстра.",
+        "picture": "quiz-detail436.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Versailles_Ch%C3%A2teau_de_Versailles_Innen_Grande_Galerie_05.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Рамен",
+        "fact": "Полный кадр — рамен.",
+        "picture": "quiz-detail256.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tsukemen.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Том-ям",
+        "fact": "Полный кадр — том-ям.",
+        "picture": "quiz-f65.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Бибимбап",
+        "fact": "Полный кадр — бибимбап.",
+        "picture": "quiz-f40.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Стокгольм",
+        "fact": "Полный кадр — стокгольм.",
+        "picture": "quiz-g66.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Циркуль",
+        "fact": "Полный кадр — циркуль.",
+        "picture": "quiz-detail72.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Zirkel.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Газета",
+        "fact": "На снимке — газета.",
+        "picture": "quiz-detail486.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Плюшевый мишка",
+        "fact": "Полный кадр — плюшевый мишка.",
+        "picture": "quiz-detail80.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Бурундук",
+        "fact": "Полный кадр — бурундук.",
+        "picture": "quiz-a27.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chipmunk_with_stuffed_cheeks_in_Prospect_Park_%2805980%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Рататуй",
+        "fact": "Полный кадр — рататуй.",
+        "picture": "quiz-f62.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Паровоз",
+        "fact": "Полный кадр — паровоз.",
+        "picture": "quiz-detail409.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Утка",
+        "fact": "Полный кадр — утка.",
+        "picture": "quiz-detail288.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ringedteal.PNG"
+      },
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Фейерверк",
+        "fact": "Полный кадр — фейерверк.",
+        "picture": "quiz-detail371.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_on_Sydney_Harbour.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Ива",
+        "fact": "Полный кадр — ива.",
+        "picture": "quiz-detail361.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Salix_alba_Morton.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Подставка для яйца",
+        "fact": "Полный кадр — подставка для яйца.",
+        "picture": "quiz-detail175.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:2007-11-12EierbecherGelbmit_braunem_Ei01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Трактор",
+        "fact": "Полный кадр — трактор.",
+        "picture": "quiz-detail395.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ford_8N.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Корзина для белья",
+        "fact": "Полный кадр — корзина для белья.",
+        "picture": "quiz-d69.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Wasmand.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Книга",
+        "fact": "На снимке — книга.",
+        "picture": "quiz-detail487.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Карусель",
+        "fact": "Полный кадр — карусель.",
+        "picture": "quiz-detail416.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Man%C3%A8geLR1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Карбонара",
+        "fact": "Полный кадр — карбонара.",
+        "picture": "quiz-f17.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Рубель",
+        "fact": "Полный кадр — рубель.",
+        "picture": "quiz-tool62.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D0%B1%D0%B5%D0%BB%D1%8C.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Лебедь",
+        "fact": "Полный кадр — лебедь.",
+        "picture": "quiz-a28.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Цветная капуста",
+        "fact": "Полный кадр — цветная капуста.",
+        "picture": "quiz-detail217.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cauliflower_broccoflower.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Абрикос",
+        "fact": "Полный кадр — абрикос.",
+        "picture": "quiz-f42.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Apricot_and_cross_section.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Блокнот",
+        "fact": "На снимке — блокнот.",
+        "picture": "quiz-detail488.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Notebooks.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Фен",
+        "fact": "Полный кадр — фен.",
+        "picture": "quiz-d10.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Hairdryer_20101109.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Титикака",
+        "fact": "Полный кадр — титикака.",
+        "picture": "quiz-titicaca.jpg",
+        "zoom": 6,
+        "focus": "43% 55%"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Димсам",
+        "fact": "Полный кадр — димсам.",
+        "picture": "quiz-f37.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_%289023590541%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Овца",
+        "fact": "Полный кадр — овца.",
+        "picture": "quiz-detail330.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Barbados_Blackbelly.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Глобус",
+        "fact": "На снимке — глобус.",
+        "picture": "quiz-detail491.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Great_Globe%2C_Guyot_Hall%2C_Princeton_University.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Нарвал",
+        "fact": "Полный кадр — нарвал.",
+        "picture": "quiz-a03.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какой вид спорта на фото?",
+        "a": "Биатлон",
+        "fact": "Полный кадр — биатлон.",
+        "picture": "quiz-biathlon.jpg",
+        "zoom": 5,
+        "focus": "58% 55%"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Бинокль",
+        "fact": "Полный кадр — бинокль.",
+        "picture": "quiz-detail37.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Binocular_with_8x_magnification_and_42_mm_lens_diameter.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Великая Китайская стена",
+        "fact": "Полный кадр — великая китайская стена.",
+        "picture": "quiz-g13.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Аэростат",
+        "fact": "Полный кадр — аэростат.",
+        "picture": "quiz-detail401.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Гондола",
+        "fact": "Полный кадр — гондола.",
+        "picture": "quiz-detail408.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Gondola_Ride.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скотч",
+        "fact": "Полный кадр — скотч.",
+        "picture": "quiz-d65.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Adhesive_tapes_clear.JPG"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Медуза",
+        "fact": "Полный кадр — медуза.",
+        "picture": "quiz-detail271.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Лобио",
+        "fact": "Полный кадр — лобио.",
+        "picture": "quiz-f36.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lobio_with_summer_savory_and_ajika.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Маракасы",
+        "fact": "Полный кадр — маракасы.",
+        "picture": "quiz-detail25.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Maracas.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Каноэ",
+        "fact": "Полный кадр — каноэ.",
+        "picture": "quiz-detail406.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Morris-canoe-600.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Сайгак",
+        "fact": "Полный кадр — сайгак.",
+        "picture": "quiz-a55.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Бабочка",
+        "fact": "Полный кадр — бабочка.",
+        "picture": "quiz-detail296.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_%28by%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Транспортир",
+        "fact": "Полный кадр — транспортир.",
+        "picture": "quiz-detail73.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Protractor2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Колун",
+        "fact": "Полный кадр — колун.",
+        "picture": "quiz-v70.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Felling_axe.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Павлин",
+        "fact": "Полный кадр — павлин.",
+        "picture": "quiz-a09.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Peacock_Plumage.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Карта мира",
+        "fact": "На снимке — карта мира.",
+        "picture": "quiz-detail492.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Equal-Earth-Physical-No-Type_%28cropped%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Коала",
+        "fact": "Полный кадр — коала.",
+        "picture": "quiz-a19.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Перо для письма",
+        "fact": "На снимке — перо для письма.",
+        "picture": "quiz-detail494.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%9C%D7%A3%2C_%D7%A0%D7%95%D7%A6%D7%94_%D7%95%D7%93%D7%99%D7%95.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Шкаф для документов",
+        "fact": "На снимке — шкаф для документов.",
+        "picture": "quiz-detail497.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Metal_File_Cabinet.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Мехико",
+        "fact": "Полный кадр — мехико.",
+        "picture": "quiz-g38.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Портфель",
+        "fact": "На снимке — портфель.",
+        "picture": "quiz-detail498.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Briefcase-photo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Бубен",
+        "fact": "Полный кадр — бубен.",
+        "picture": "quiz-detail31.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pandeiro_new_30-09-07.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Раковина",
+        "fact": "Полный кадр — раковина.",
+        "picture": "quiz-detail141.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Stainless_Steel_Sink.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пивные кружки",
+        "fact": "Полный кадр — пивные кружки.",
+        "picture": "quiz-detail167.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:AnasaziMugs.jpeg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Мопс",
+        "fact": "Полный кадр — мопс.",
+        "picture": "quiz-detail341.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Mops-duke-mopszucht-vom-maegdebrunnen.jpg"
+      },
+      {
+        "used": true,
+        "q": "Назовите марку и модель автомобиля.",
+        "a": "Toyota Prius",
+        "fact": "Полный кадр — toyota prius.",
+        "picture": "quiz-detail389.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_%28V%29_%E2%80%93_f_18112022.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Белый носорог",
+        "fact": "Полный кадр — белый носорог.",
+        "picture": "quiz-a15.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Коса-литовка",
+        "fact": "Полный кадр — коса-литовка.",
+        "picture": "quiz-tool68.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Scythe.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Окарина",
+        "fact": "Полный кадр — окарина.",
+        "picture": "quiz-detail30.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ocarina.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за игра?",
+        "a": "Домино",
+        "fact": "Полный кадр — домино.",
+        "picture": "quiz-detail76.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Dominospiel.JPG"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Лошадь",
+        "fact": "Полный кадр — лошадь.",
+        "picture": "quiz-detail331.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Тако",
+        "fact": "Полный кадр — тако.",
+        "picture": "quiz-f31.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Стетоскоп",
+        "fact": "На снимке — стетоскоп.",
+        "picture": "quiz-detail501.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Stethoscope-2.png"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Совок для мусора",
+        "fact": "Полный кадр — совок для мусора.",
+        "picture": "quiz-d71.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Stofferenblik.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Осло",
+        "fact": "Полный кадр — осло.",
+        "picture": "quiz-g69.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nationaltheatret_evening.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Огнетушитель",
+        "fact": "На снимке — огнетушитель.",
+        "picture": "quiz-detail509.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Wheeled_fire_extinguisher.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Вена",
+        "fact": "Полный кадр — вена.",
+        "picture": "quiz-g23.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Хельсинки",
+        "fact": "Полный кадр — хельсинки.",
+        "picture": "quiz-g67.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Suomenlinna_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Кекс в кружке",
+        "fact": "Полный кадр — кекс в кружке.",
+        "picture": "quiz-detail244.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Tassenkuchen_.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Брошь",
+        "fact": "Полный кадр — брошь.",
+        "picture": "quiz-detail128.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Small_Square-headed_Brooch_%28FindID_1016%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Корона",
+        "fact": "Полный кадр — корона.",
+        "picture": "quiz-detail129.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_Edward%27s_Crown.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Карабин",
+        "fact": "На снимке — карабин.",
+        "picture": "quiz-detail513.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Assorted_Biners.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Фенек",
+        "fact": "Полный кадр — фенек.",
+        "picture": "quiz-a20.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Ягуар",
+        "fact": "Полный кадр — ягуар.",
+        "picture": "quiz-a54.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Подводная лодка",
+        "fact": "Полный кадр — подводная лодка.",
+        "picture": "quiz-detail404.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какой вид спорта на фото?",
+        "a": "Баскетбол",
+        "fact": "Полный кадр — баскетбол.",
+        "picture": "quiz-s02.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_%282751923597%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Верёвка",
+        "fact": "На снимке — верёвка.",
+        "picture": "quiz-detail514.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cordage_en_chanvre.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Кошачий лемур",
+        "fact": "Полный кадр — кошачий лемур.",
+        "picture": "quiz-a46.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_%28Lemur_catta%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Лиссабон",
+        "fact": "Полный кадр — лиссабон.",
+        "picture": "quiz-g30.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lisbon_%2836831596786%29_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Токио",
+        "fact": "Полный кадр — токио.",
+        "picture": "quiz-g29.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Гну",
+        "fact": "Полный кадр — гну.",
+        "picture": "quiz-a45.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Blue_Wildebeest%2C_Ngorongoro.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Укулеле",
+        "fact": "Полный кадр — укулеле.",
+        "picture": "quiz-detail17.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ukulele1_HiRes.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Тупик",
+        "fact": "Полный кадр — тупик.",
+        "picture": "quiz-a36.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Puffin_%28Fratercula_arctica%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Бананы",
+        "fact": "Полный кадр — бананы.",
+        "picture": "quiz-detail182.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Цепь",
+        "fact": "На снимке — цепь.",
+        "picture": "quiz-detail515.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Broad_chain_closeup.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Лопата",
+        "fact": "Полный кадр — лопата.",
+        "picture": "quiz-detail85.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Skovl.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Отвес",
+        "fact": "На снимке — отвес.",
+        "picture": "quiz-detail516.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Plumb_bob.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Сковорода",
+        "fact": "Полный кадр — сковорода.",
+        "picture": "quiz-detail151.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pfanne_%28Edelstahl%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Калькулятор",
+        "fact": "Полный кадр — калькулятор.",
+        "picture": "quiz-detail51.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Elka-22_%28I197211%29.png"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Холодильник",
+        "fact": "Полный кадр — холодильник.",
+        "picture": "quiz-d56.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Заяц-русак",
+        "fact": "Полный кадр — заяц-русак.",
+        "picture": "quiz-a25.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:European_hare_%28_Lepus_europaeus%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Далматинец",
+        "fact": "Полный кадр — далматинец.",
+        "picture": "quiz-detail340.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Стриж",
+        "fact": "Полный кадр — стриж.",
+        "picture": "quiz-a34.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Шторы",
+        "fact": "Полный кадр — шторы.",
+        "picture": "quiz-d53.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Gordijnen_aan_venster.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Штрудель",
+        "fact": "Полный кадр — штрудель.",
+        "picture": "quiz-f59.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Strudel_bei_Strudel-Caf%C3%A9_Kr%C3%B6ll_in_Innsbruck_1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Уровень",
+        "fact": "На снимке — уровень.",
+        "picture": "quiz-detail517.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:DetalleNivelDeBurbuja.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кисть",
+        "fact": "Полный кадр — кисть.",
+        "picture": "quiz-detail68.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Paintbrushes.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Морской ёж",
+        "fact": "Полный кадр — морской ёж.",
+        "picture": "quiz-detail274.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Urchin9b.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Манул",
+        "fact": "Полный кадр — манул.",
+        "picture": "quiz-a31.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Manoel.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Киев",
+        "fact": "Полный кадр — киев.",
+        "picture": "quiz-g59.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:17-07-02-Maidan_Nezalezhnosti_RR74377-PANORAMA.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Наждачная бумага",
+        "fact": "На снимке — наждачная бумага.",
+        "picture": "quiz-detail518.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пульт",
+        "fact": "Полный кадр — пульт.",
+        "picture": "quiz-d61.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuon-N2000-Remote-Control.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Лось",
+        "fact": "Полный кадр — лось.",
+        "picture": "quiz-a30.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кошелёк",
+        "fact": "Полный кадр — кошелёк.",
+        "picture": "quiz-d55.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:WalletMpegMan.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Малярный валик",
+        "fact": "На снимке — малярный валик.",
+        "picture": "quiz-detail519.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Farbroller.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Леопард",
+        "fact": "Полный кадр — леопард.",
+        "picture": "quiz-a42.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:African_leopard_male_%28cropped%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кирпич",
+        "fact": "На снимке — кирпич.",
+        "picture": "quiz-detail522.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Brick.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Апельсин",
+        "fact": "Полный кадр — апельсин.",
+        "picture": "quiz-detail181.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:OrangeBloss_wb.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Вешалка",
+        "fact": "Полный кадр — вешалка.",
+        "picture": "quiz-d11.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Wire-and-Wooden-CoatHangers.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Черепица",
+        "fact": "На снимке — черепица.",
+        "picture": "quiz-detail523.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:%27Church_of_St_Andrew%27_Greensted%2C_Ongar%2C_Essex_England_-_nave_and_south_porch_roofs.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Камамбер",
+        "fact": "Полный кадр — камамбер.",
+        "picture": "quiz-f52.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Camembert_de_Normandie_%28AOP%29_11.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Макарон",
+        "fact": "Полный кадр — макарон.",
+        "picture": "quiz-f35.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Сырники",
+        "fact": "Полный кадр — сырники.",
+        "picture": "quiz-f25.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Syrniki6.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кусачки для ногтей",
+        "fact": "На снимке — кусачки для ногтей.",
+        "picture": "quiz-detail526.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Nail-clippers-variety.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Ананас",
+        "fact": "Полный кадр — ананас.",
+        "picture": "quiz-detail183.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Венчик",
+        "fact": "Полный кадр — венчик.",
+        "picture": "quiz-d43.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Schneebesen1.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Напёрсток",
+        "fact": "На снимке — напёрсток.",
+        "picture": "quiz-detail529.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Fingerhut.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Дверной звонок",
+        "fact": "Полный кадр — дверной звонок.",
+        "picture": "quiz-d52.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chetham%27s_Library_2015_28.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Палочки для еды",
+        "fact": "Полный кадр — палочки для еды.",
+        "picture": "quiz-detail158.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Many-chopsticks.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Выдра",
+        "fact": "Полный кадр — выдра.",
+        "picture": "quiz-detail323.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Fischotter%2C_Lutra_Lutra.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Маяк",
+        "fact": "Полный кадр — маяк.",
+        "picture": "quiz-detail417.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_60D_2012_05_13_8760_DxO_retusche.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Ехидна",
+        "fact": "Полный кадр — ехидна.",
+        "picture": "quiz-a68.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Short-beaked_echidna_in_ANBG.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Колода",
+        "fact": "Полный кадр — колода.",
+        "picture": "quiz-v68.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%A0palek_na_%C5%A1t%C3%ADp%C3%A1n%C3%AD.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скорая помощь",
+        "fact": "Полный кадр — скорая помощь.",
+        "picture": "quiz-detail399.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Stockholm%2C_ambulans%2C_2014%2C_21.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Трамвай",
+        "fact": "Полный кадр — трамвай.",
+        "picture": "quiz-detail410.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Muzeum_MHD%2C_tramvaje_T3_8084_a_6149%2C_zep%C5%99edu.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Фузилли",
+        "fact": "Полный кадр — фузилли.",
+        "picture": "quiz-f63.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cooked-Fusilli-on-plate-1.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Перчатка",
+        "fact": "Полный кадр — перчатка.",
+        "picture": "quiz-detail114.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Disposable_nitrile_glove.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Тяпка",
+        "fact": "Полный кадр — тяпка.",
+        "picture": "quiz-tool66.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Hoe.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Планер",
+        "fact": "Полный кадр — планер.",
+        "picture": "quiz-detail402.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Dg800.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Метла",
+        "fact": "Полный кадр — метла.",
+        "picture": "quiz-detail84.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:BroomsforSale.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Навесной замок",
+        "fact": "Полный кадр — навесной замок.",
+        "picture": "quiz-detail98.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Иголка",
+        "fact": "На снимке — иголка.",
+        "picture": "quiz-detail530.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:A_depiction_of_needle.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кухонный нож",
+        "fact": "Полный кадр — кухонный нож.",
+        "picture": "quiz-detail156.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cucina_012.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Спицы",
+        "fact": "На снимке — спицы.",
+        "picture": "quiz-detail531.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Knitting_needles_2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Тёрка",
+        "fact": "Полный кадр — тёрка.",
+        "picture": "quiz-d20.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuechenreibe_%28fcm%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Зубр",
+        "fact": "Полный кадр — зубр.",
+        "picture": "quiz-a05.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:European_bison_%28Bison_bonasus%29_male_Bia%C5%82owieza.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Крючок для вязания",
+        "fact": "На снимке — крючок для вязания.",
+        "picture": "quiz-detail532.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Inline_and_tapered_crochet_hooks.png"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пряжа",
+        "fact": "На снимке — пряжа.",
+        "picture": "quiz-detail533.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Yarn_at_Folklife_-_Stierch.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Анаконда",
+        "fact": "Полный кадр — анаконда.",
+        "picture": "quiz-a33.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Eunectes_murinus2.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что на зимней фотографии?",
+        "a": "Конфетти",
+        "fact": "Полный кадр — конфетти.",
+        "picture": "quiz-detail376.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Confetti_on_groom_at_Ash_Vale_%28Unsplash%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пуговица",
+        "fact": "На снимке — пуговица.",
+        "picture": "quiz-detail534.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Reserveknapper_til_Hans%27_uniform.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Скворечник",
+        "fact": "Полный кадр — скворечник.",
+        "picture": "quiz-birdhouse.jpg",
+        "zoom": 8,
+        "focus": "45% 45%"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Молния",
+        "fact": "На снимке — молния.",
+        "picture": "quiz-detail535.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что попало в кадр?",
+        "a": "Масленичные блины",
+        "fact": "Полный кадр — масленичные блины.",
+        "picture": "quiz-maslenitsa.jpg",
+        "zoom": 4,
+        "focus": "48% 45%"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Губная гармошка",
+        "fact": "Полный кадр — губная гармошка.",
+        "picture": "quiz-detail11.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chromonica.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Пяльцы",
+        "fact": "На снимке — пяльцы.",
+        "picture": "quiz-detail539.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Borduurring.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Джелато",
+        "fact": "Полный кадр — джелато.",
+        "picture": "quiz-f39.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Delicious_Gelato_on_display.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Кукла",
+        "fact": "Полный кадр — кукла.",
+        "picture": "quiz-detail81.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Poup%C3%A9e_c_1870.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Троллейбус",
+        "fact": "Полный кадр — троллейбус.",
+        "picture": "quiz-detail411.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:S5A-0062_at_Wusong_Rd%2C_Tanggu_Rd_%2820251029065137%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за спортивный инвентарь?",
+        "a": "Сноуборд",
+        "fact": "Полный кадр — сноуборд.",
+        "picture": "quiz-s05.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Snowboard_pow.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Дуриан",
+        "fact": "Полный кадр — дуриан.",
+        "picture": "quiz-detail203.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Durio_kutej_F_070203_ime.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Сушильная машина",
+        "fact": "На снимке — сушильная машина.",
+        "picture": "quiz-detail543.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Whirlpool_Cabrio_Dryer.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Вантуз",
+        "fact": "На снимке — вантуз.",
+        "picture": "quiz-detail549.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Plopper.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Дикобраз",
+        "fact": "Полный кадр — дикобраз.",
+        "picture": "quiz-a61.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Erethizon_dorsatum_-_Prince_Rupert.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Вафельный рожок",
+        "fact": "Полный кадр — вафельный рожок.",
+        "picture": "quiz-detail251.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Strawberry_ice_cream_cone_%285076899310%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Сибирский хаски",
+        "fact": "Полный кадр — сибирский хаски.",
+        "picture": "quiz-detail344.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Американские горки",
+        "fact": "Полный кадр — американские горки.",
+        "picture": "quiz-detail415.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Белый медведь",
+        "fact": "Полный кадр — белый медведь.",
+        "picture": "quiz-detail324.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Подсолнух",
+        "fact": "Полный кадр — подсолнух.",
+        "picture": "quiz-detail348.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunflower3-2012.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Тапочки",
+        "fact": "Полный кадр — тапочки.",
+        "picture": "quiz-d35.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Slippers.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Бобр",
+        "fact": "Полный кадр — бобр.",
+        "picture": "quiz-detail322.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:American_Beaver.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Мышеловка",
+        "fact": "На снимке — мышеловка.",
+        "picture": "quiz-detail550.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Чайка",
+        "fact": "Полный кадр — чайка.",
+        "picture": "quiz-detail295.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Saundersilarus_saundersi_2739737.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Попугай",
+        "fact": "Полный кадр — попугай.",
+        "picture": "quiz-detail282.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunconurepuzzle.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Ключ",
+        "fact": "Полный кадр — ключ.",
+        "picture": "quiz-d40.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_%28DSCF2659%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Ценник",
+        "fact": "Полный кадр — ценник.",
+        "picture": "quiz-d44.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Pullietikett.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Императорский пингвин",
+        "fact": "Полный кадр — императорский пингвин.",
+        "picture": "quiz-a17.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте растение.",
+        "a": "Бамбук",
+        "fact": "Полный кадр — бамбук.",
+        "picture": "quiz-detail354.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Шиншилла",
+        "fact": "Полный кадр — шиншилла.",
+        "picture": "quiz-a23.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinchilla_lanigera_%28Wroclaw_zoo%29-2.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Карри",
+        "fact": "Полный кадр — карри.",
+        "picture": "quiz-f29.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_Lamb_Curry_Madras.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Канноли",
+        "fact": "Полный кадр — канноли.",
+        "picture": "quiz-f57.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Бефстроганов",
+        "fact": "Полный кадр — бефстроганов.",
+        "picture": "quiz-f58.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Moscow_%288351271825%29.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Мухобойка",
+        "fact": "На снимке — мухобойка.",
+        "picture": "quiz-detail551.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Fly-swatter.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Крем для обуви",
+        "fact": "На снимке — крем для обуви.",
+        "picture": "quiz-detail552.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Open_black_Kiwi.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Чебурек",
+        "fact": "Полный кадр — чебурек.",
+        "picture": "quiz-f09.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Ayran%2B%C3%87ib%C3%B6rek.jpg"
+      },
+      {
+        "used": true,
+        "q": "Какое место снято на фото?",
+        "a": "Варшава",
+        "fact": "Полный кадр — варшава.",
+        "picture": "quiz-g15.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Окапи",
+        "fact": "Полный кадр — окапи.",
+        "picture": "quiz-a70.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_%28Loir-et-Cher%29._Okapi.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Шарф",
+        "fact": "Полный кадр — шарф.",
+        "picture": "quiz-d33.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Телефонная будка",
+        "fact": "Полный кадр — телефонная будка.",
+        "picture": "quiz-detail427.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Lightmatter_phonebooths_%28_South_Lake%2C_Pasadena%2C_California%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Шнурки",
+        "fact": "На снимке — шнурки.",
+        "picture": "quiz-detail554.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Shoelaces_20050719_001.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Стейк",
+        "fact": "Полный кадр — стейк.",
+        "picture": "quiz-f18.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Какапо",
+        "fact": "Полный кадр — какапо.",
+        "picture": "quiz-a53.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Sirocco_full_length_portrait.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Шмель",
+        "fact": "Полный кадр — шмель.",
+        "picture": "quiz-a29.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Bombus_lapidarius_-_Melilotus_officinalis_-_Tallinn.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Тофу",
+        "fact": "Полный кадр — тофу.",
+        "picture": "quiz-f08.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_%28Kinugoshi_Tofu%29.JPG"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Душ",
+        "fact": "Полный кадр — душ.",
+        "picture": "quiz-detail139.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Dusche-cut-w025-h025.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Удлинитель",
+        "fact": "Полный кадр — удлинитель.",
+        "picture": "quiz-d58.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Extension_cord.JPG"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Аудиокассета",
+        "fact": "Полный кадр — аудиокассета.",
+        "picture": "quiz-detail46.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cassette_Write_Protect_IV.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Пад тай",
+        "fact": "Полный кадр — пад тай.",
+        "picture": "quiz-f20.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что здесь съедобного?",
+        "a": "Ризотто",
+        "fact": "Полный кадр — ризотто.",
+        "picture": "quiz-f45.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Помада",
+        "fact": "На снимке — помада.",
+        "picture": "quiz-detail557.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Magenta_lipstick_-_model_Eve_Casini.jpg"
+      }
+    ],
+    [
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Каракал",
+        "fact": "Полный кадр — каракал.",
+        "picture": "quiz-a35.jpg",
+        "zoom": 3,
+        "focus": "50% 50%",
+        "source": "https://commons.wikimedia.org/wiki/File:Caracal_on_the_road%2C_early_morning_in_Kgalagadi_%2836173878220%29_%28cropped%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Тушь",
+        "fact": "На снимке — тушь.",
+        "picture": "quiz-detail558.jpg",
+        "zoom": 4,
+        "focus": "48% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Mascara_de_pesta%C3%B1as.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Дверной глазок",
+        "fact": "Полный кадр — дверной глазок.",
+        "picture": "quiz-d60.jpg",
+        "zoom": 5,
+        "focus": "58% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Peephole.jpg"
+      },
+      {
+        "used": true,
+        "q": "Что за предмет на фото?",
+        "a": "Корова",
+        "fact": "Полный кадр — корова.",
+        "picture": "quiz-v67.jpg",
+        "zoom": 6,
+        "focus": "43% 55%",
+        "source": "https://commons.wikimedia.org/wiki/File:Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Тукан",
+        "fact": "Полный кадр — тукан.",
+        "picture": "quiz-a59.jpg",
+        "zoom": 7,
+        "focus": "56% 48%",
+        "source": "https://commons.wikimedia.org/wiki/File:Toucans_%28Ramphastidae%29.jpg"
+      },
+      {
+        "used": true,
+        "q": "Узнайте животное по фрагменту.",
+        "a": "Пингвин",
+        "fact": "Полный кадр — пингвин.",
+        "picture": "quiz-detail281.jpg",
+        "zoom": 8,
+        "focus": "45% 45%",
+        "source": "https://commons.wikimedia.org/wiki/File:Penguins_on_Gourdin_Island.jpg"
+      }
+    ]
+  ],
+  "variants": true
+}

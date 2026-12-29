@@ -1,0 +1,34 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node --test game.test.cjs server.test.cjs",
+    "test:browser": "node pack.cjs && node browser-check.cjs Ёлки-квиз.html && node scenarios.cjs Ёлки-квиз.html",
+    "desktop": "electron .",
+    "test:files": "node pack.cjs --desktop --if-changed && node browser-check.cjs index.html && node scenarios.cjs index.html",
+    "test:desktop": "node --test desktop-check.cjs",
+    "test:latency": "node latency.cjs",
+    "release:web": "node release.cjs",
+    "release:mac": "npm run release:web && electron-builder --config electron-builder.cjs --mac --publish never",
+    "release:win": "npm run release:web && electron-builder --config electron-builder.cjs --win --x64 --publish never",
+    "release:all": "npm run release:web && electron-builder --config electron-builder.cjs --mac --win --publish never",
+    "test:frames": "node frames.cjs",
+    "test:web-phone": "node --test web-phone-check.cjs",
+    "verify:release": "node verify-release.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "playwright": "1.62.1"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11",
+    "qrcode-terminal": "^0.12.0",
+    "ws": "8.23.4"
+  },
+  "name": "novogodnyaya-igra",
+  "productName": "Ёлки-квиз",
+  "main": "desktop/main.cjs",
+  "version": "0.1.4",
+  "description": "Новогодняя викторина для компании",
+  "author": "Ёлки-квиз"
+}

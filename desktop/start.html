@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'">
+<title>Ёлки-квиз</title>
+<style>
+  body { margin:0; height:100vh; display:grid; place-content:center; justify-items:center; gap:17px;
+    background:radial-gradient(ellipse at 50% 20%,#193880,#061444 75%); color:#fff; font:600 19px system-ui }
+  img { width:210px; height:96px; object-fit:contain; filter:drop-shadow(0 5px 6px #0006) }
+  progress { width:190px; height:4px; appearance:none; border:none; border-radius:4px; overflow:hidden }
+  progress::-webkit-progress-bar { background:linear-gradient(90deg,#3358ad 30%,#ffda66 50%,#3358ad 70%);
+    background-size:300% 100%; animation:travel 1.5s infinite linear }
+  @keyframes travel { from { background-position:100% 0 } to { background-position:0 0 } }
+  @media (prefers-reduced-motion: reduce) { progress::-webkit-progress-bar { animation:none; background:#ffda66 } }
+  body:has(#source:not([hidden])) { gap:12px; text-align:center }
+  body:has(#source:not([hidden])) img { width:172px; height:76px }
+  #source { width:394px; font:15px/1.4 system-ui; color:#d5e5ff }
+  p { margin:0 auto 12px }
+  #reason { color:white; font-weight:500 }
+  button { display:block; margin:0 auto; cursor:pointer; padding:11px 24px; border-radius:24px;
+    background:none; color:#d5e5ff; font:600 15px system-ui; border:0 }
+  #choose { color:#102454; background:linear-gradient(#fff0a5,#ffc745); box-shadow:0 3px #bf7320; margin:20px auto 8px }
+  button:hover { filter:brightness(1.12); text-decoration:underline }
+  button:focus-visible { outline:2px solid white; outline-offset:4px }
+</style>
+<img src="../assets/logo.webp" alt="Ёлки-квиз">
+<div role="status">Проверяем обновления</div>
+<progress aria-label="Подготовка игры"></progress>
+<section id="source" hidden>
+  <p id="reason"></p>
+  <p>Выберите доверенную папку «Ёлки-квиз», где лежат <b>index.html</b>, <b>app.js</b>, <b>bank</b> и <b>assets</b>. Игра будет проверять её при каждом запуске.</p>
+  <button id="choose">Выбрать папку</button>
+  <button id="skip">Играть без обновления</button>
+</section>
+</html>

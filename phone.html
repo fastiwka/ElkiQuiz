@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Ёлки-квиз · Игрок</title>
+<style>
+  body { margin:0; background:radial-gradient(ellipse at top,#234cac,#071438 70%); color:white; font:18px system-ui; text-align:center }
+  main { width:min(88vw,420px); min-height:100svh; margin:auto; display:flex; flex-direction:column; justify-content:center; gap:18px }
+  h1 { font-size:26px; overflow-wrap:anywhere; margin:0 }
+  button,input { font:inherit; border:0; border-radius:16px; padding:16px; width:100%; box-sizing:border-box; touch-action:manipulation }
+  button { background:#ffdf65; color:#152753; font-weight:700; overflow-wrap:anywhere }
+  button:disabled { background:#25487d; color:#b8d2f3; box-shadow:none }
+  #buzz { border-radius:50%; width:min(72vw,32svh,260px); aspect-ratio:1; font-size:clamp(20px,6vw,30px); box-shadow:0 8px 0 #c9872a; margin:0 auto }
+  main:has(#buzz) { justify-content:flex-start; padding-top:12px; box-sizing:border-box }
+  main:has(#buzz) h1 { font-size:20px; height:3em; display:grid; align-items:center }
+  .status { margin:12px auto; font-size:18px; min-height:3em; overflow-wrap:anywhere }
+  .choices { display:grid; gap:8px; margin-top:12px; max-height:50svh; overflow:auto }
+  .choices button,.quick button { font-size:16px; padding:12px }
+  .quick { display:flex; gap:6px }
+  .prices { display:grid; grid-template-columns:repeat(3,1fr); gap:6px }
+  .prices button { padding:12px 4px }
+  .entry-actions { position:sticky; top:0; background:#142c67; padding:8px; border-radius:14px }
+  .entry-actions strong { display:block; margin-bottom:8px; color:#ffdf65 }
+  main:has(#entry) { justify-content:flex-start; padding-top:12px; box-sizing:border-box }
+  #connection { position:fixed; bottom:0; left:0; right:0; padding:10px; background:#832743; z-index:2 }
+  #pass { margin-bottom:10px }
+  .power,.clue { margin-top:12px }
+  .turn { margin:8px auto }
+  #buzz:disabled { box-shadow:none }
+  #buzz.locked { width:100%; aspect-ratio:auto; border-radius:16px; font-size:20px }
+  #buzz.won { background:#ffdf65; color:#152753 }
+  .status.active { min-height:0; color:#ffdf65; font-size:20px; font-weight:700; margin:18px auto }
+  .status.active small { display:block; font-size:17px; margin-top:6px; color:#e1eeff }
+  .turn { color:#ffdf65; font-size:24px; font-weight:750; margin:16px auto }
+  .power,.clue { border:1px solid #88b8ff; background:#22468f; color:white; border-radius:18px; padding:18px 14px }
+  .power { display:flex; text-align:left; align-items:center; gap:12px; box-shadow:0 4px 0 #071638 }
+  .power span:first-child { font-size:26px }
+  .power small { display:block; font-size:15px; font-weight:400; color:#d5e7ff; margin-top:5px }
+  .power strong { margin-left:auto; color:#ffdf65; white-space:nowrap; font-size:16px }
+  .clue { border:2px solid #ffdf65; background:#0a1c47; color:#ffdf65; overflow-wrap:anywhere; margin:0 auto }
+  .clue b { display:block; color:#ffdf65; font-size:clamp(26px,8vw,40px); line-height:1.28; margin-top:12px; letter-spacing:.04em }
+  .clue i { color:#bcd3ff; font-style:normal }
+  #leave { color:#b6d6ff; background:none; font-size:16px }
+  dialog { width:min(80vw,360px); padding:20px; border:1px solid #88b8ff; border-radius:20px; background:#152753; color:white }
+  dialog::backdrop { background:#071438b3 }
+  dialog h2 { font-size:22px; margin:0 0 20px }
+  #confirm-leave, #rejoin { background:#25487d; color:white }
+  #rejoin { margin-top:12px; overflow-wrap:anywhere }
+  .turn { overflow-wrap:anywhere }
+  form { display:grid; gap:12px }
+  #join-error,#entry-error { color:#ffc7c7; margin:0 }
+  #join-error:empty,#entry-error:empty { display:none }
+</style>
+<main>
+  <h1>🎄 Ёлки-квиз</h1>
+  <section></section>
+  <div id="connection" role="status" hidden>Восстанавливаем связь…</div>
+  <button id="leave" hidden>Сменить игрока</button>
+  <dialog id="switch-player" aria-labelledby="switch-title">
+    <h2 id="switch-title">Сменить игрока?</h2>
+    <form method="dialog">
+      <button autofocus>Вернуться в игру</button>
+      <button id="confirm-leave" value="leave">Выйти и сменить игрока</button>
+    </form>
+  </dialog>
+</main>
+<script>
+  const title=document.querySelector('h1'), panel=document.querySelector('section'), leave=document.querySelector('#leave');
+  const switchPlayer=document.querySelector('#switch-player');
+  const connection=document.querySelector('#connection');
+  let token=sessionStorage.getItem('player'), last='', pending, round, playerName;
+  let draft='', draftRound, sending, accepted=false, deadline;
+  function showChoices(choices) {
+    const list=document.createElement('div');
+    list.className='choices';
+    panel.append(list);
+    for(const {topic,prices} of choices) {
+      const button=document.createElement('button');
+      button.textContent=topic;
+      button.onclick=()=>{
+        list.querySelector('.prices')?.remove();
+        const grid=document.createElement('div');
+        grid.className='prices';
+        for(const price of prices) {
+          const cell=document.createElement('button');
+          cell.textContent=price;
+          cell.onclick=()=>{
+            list.replaceChildren();
+            const message=document.createElement('p');
+            message.textContent='Назовите ведущему «'+topic+' за '+price+'»';
+            const back=document.createElement('button');
+            back.textContent='Выбрать другую тему';
+            back.onclick=()=>{list.remove();showChoices(choices)};
+            list.append(message,back);
+          };
+          grid.append(cell);
+        }
+        button.after(grid);
+        grid.scrollIntoView({block:'nearest'});
+      };
+      list.append(button);
+    }
+  }
+  function show(data) {
+    const {phase,name,allowed,locked,won,submitted,limit}=data;
+    if(data.token && token!==data.token) sessionStorage.setItem('player',token=data.token);
+    if(phase==='join' && token) {
+      sessionStorage.removeItem('player');
+      token=null;
+    }
+    if(data.round!==round) sending=null;
+    round=data.round;
+    if(data.submittedAnswer) accepted=true;
+    if(phase==='bets') accepted=false;
+    deadline=phase==='answer'?data.endsAt:undefined;
+    if(phase==='join' && panel.querySelector('#join-form')) {
+      if(data.error) panel.querySelector('#join-error').textContent=data.error;
+      return;
+    }
+    const view=JSON.stringify(data);
+    if(view===last) return;
+    if(phase==='bets' && panel.querySelector('#entry') && !submitted && draftRound===round) {
+      last=view;
+      panel.querySelector('#entry').oninput();
+      return;
+    }
+    last=view;
+    playerName=name;
+    title.textContent='🎄 '+(name || 'Ёлки-квиз');
+    leave.hidden=!name || phase==='joining';
+    panel.replaceChildren();
+    if(phase==='join') {
+      panel.innerHTML=`
+        <form id="join-form">
+          <label for="player-name">Как вас зовут?</label>
+          <input id="player-name" placeholder="Имя или команда" maxlength="18" required autocomplete="nickname" enterkeyhint="go">
+          <p id="join-error" role="alert"></p>
+          <button>Присоединиться</button>
+        </form>`;
+      const input=panel.querySelector('input');
+      const previous=sessionStorage.getItem('previous-name');
+      if(previous) {
+        const back=document.createElement('button');
+        back.id='rejoin';
+        back.textContent='Вернуться в игру: '+previous;
+        back.onclick=()=>submit({join:previous});
+        panel.append(back);
+      }
+      const error=panel.querySelector('#join-error');
+      error.textContent=data.error||'';
+      input.oninput=()=>error.textContent='';
+      panel.querySelector('form').onsubmit=e=>{
+        e.preventDefault();
+        const join=input.value.trim();
+        if(!join) return error.textContent='Введите имя или название команды.';
+        submit({join});
+      };
+    } else if(phase==='joining') {
+      panel.textContent='Подключаемся к игре…';
+    } else if(phase==='wait' && (data.choosing || data.chooserName)) {
+      const turn=document.createElement('div');
+      turn.className='turn';
+      turn.setAttribute('role','status');
+      turn.textContent=data.choosing?'Вы выбираете тему':'Тему выбирает '+data.chooserName;
+      panel.append(turn,data.choosing?'Назовите тему и стоимость вопроса вслух.':'Ждите следующего вопроса');
+      if(data.choosing && data.choices) showChoices(data.choices);
+    } else if(phase==='result' && data.delta) {
+      const {amount,score}=data.delta;
+      panel.textContent='За вопрос '+(amount>0?'+':amount<0?'−':'')+Math.abs(amount)+'. У вас '+score+' очков за раунд';
+    } else if(phase==='break') {
+      panel.innerHTML='<div class="turn">Перерыв</div>';
+    } else if(phase==='paper') {
+      panel.textContent='Запишите ставку и ответ на бумаге.';
+    } else if(phase==='buzz' || phase==='rehearsal') {
+      if(phase==='rehearsal' && submitted) return panel.textContent='Нажатие получено!';
+      if(phase==='rehearsal') panel.append('Репетиция');
+      const button=document.createElement('button');
+      button.id='buzz';
+      button.disabled=!allowed || locked || !!sending;
+      button.textContent=won?'Ваш ход':locked?'Ждите следующего хода':data.exclusive?'Отвечаю':'Я знаю!';
+      button.classList.toggle('locked',locked);
+      button.classList.toggle('won',won);
+      const status=document.createElement('p');
+      status.className='status';
+      status.setAttribute('role','status');
+      status.classList.toggle('active',locked);
+      status.textContent=sending?'Отправляем…':won?'Отвечайте вслух':locked?'Отвечает '+data.firstName:
+        data.reason || (!allowed?'Ждите следующего вопроса':data.tutorial?'Нажмите, когда знаете ответ':'Можно отвечать');
+      if(locked && !won && (data.firstPower || data.reason)) {
+        const info=document.createElement('small');
+        info.textContent=[data.firstPower,data.reason].filter(Boolean).join(' · ');
+        status.append(info);
+      }
+      const press=()=>{
+        if(!button.disabled) submit({action:'buzz',round});
+      };
+      button.onpointerdown=press;
+      button.onclick=e=>{if(!e.detail) press()};
+      panel.append(button,status);
+      if(data.exclusive) {
+        const pass=document.createElement('button');
+        pass.id='pass';
+        pass.textContent='Пас';
+        pass.onclick=()=>submit({action:'pass',round});
+        panel.append(pass);
+      }
+      if(won && data.power) {
+        const {icon,title,effect,count}=data.power;
+        if(data.clue) {
+          const clue=document.createElement('p');
+          clue.className='clue';
+          clue.textContent=icon+' '+title;
+          const result=document.createElement('b');
+          for(const part of data.clue.split(/(•+)/)) {
+            if(!part.startsWith('•')) result.append(part);
+            else {
+              const hidden=document.createElement('i');
+              hidden.textContent=part;
+              result.append(hidden);
+            }
+          }
+          clue.append(result);
+          panel.append(clue);
+        } else {
+          const button=document.createElement('button');
+          button.className='power';
+          button.disabled=data.requested;
+          const symbol=document.createElement('span');
+          symbol.textContent=icon;
+          const text=document.createElement('span');
+          text.textContent=title;
+          const description=document.createElement('small');
+          description.textContent=data.requested?'Получаем подсказку…':effect;
+          text.append(description);
+          const remaining=document.createElement('strong');
+          remaining.textContent='⚡ '+count;
+          button.append(symbol,text,remaining);
+          button.onclick=()=>{
+            button.disabled=true;
+            submit({action:'power',round});
+          };
+          panel.append(button);
+        }
+        return;
+      }
+    } else if(phase==='bets' || phase==='answer') {
+      const bet=phase==='bets';
+      if(submitted) return panel.textContent=bet?'Ставка принята. Ждите ведущего.':'Ответ принят';
+      if(draftRound!==round) {
+        draft='';
+        draftRound=round;
+      }
+      panel.innerHTML='<form><label for="entry">'+(bet?'Ставка от 0 до '+limit:'Ваш ответ')+'</label>'+
+        '<div class="entry-actions"><strong id="remaining"></strong><button>Отправить ответ</button></div>'+
+        '<input id="entry" required autocomplete="off" '+(bet?'type="number" inputmode="numeric" min="0" max="'+limit+'"':'maxlength="200"')+'>'+
+        '<p id="entry-error" role="alert"></p></form>';
+      const input=panel.querySelector('input');
+      const action=panel.querySelector('form button');
+      const preview=panel.querySelector('#remaining');
+      input.value=draft;
+      input.oninput=()=>{
+        draft=input.value;
+        panel.querySelector('#entry-error').textContent='';
+        if(!bet) return;
+        const stake=input.valueAsNumber;
+        action.disabled=!input.validity.valid || !!sending;
+        action.textContent=sending?'Отправляем…':!limit?'Продолжить со ставкой 0':'Отправить ставку '+(input.validity.valid?stake:'');
+        const bonus=JSON.parse(last).bonus;
+        preview.textContent=!limit?(bonus?'За верный ответ +100':'Бонус выключен. Счёт останется прежним.'):
+          input.validity.valid?'Верно — станет '+(data.score+stake)+'. Ошибка — останется '+(data.score-stake):'Введите целую сумму от 0 до '+limit;
+      };
+      if(bet) {
+        if(!limit) {
+          input.value='0';
+          input.hidden=true;
+        } else {
+          const quick=document.createElement('div');
+          quick.className='quick';
+          for(const [label,value] of [['0',0],['Половина',Math.floor(limit/2)],['Всё',limit]]) {
+            const button=document.createElement('button');
+            button.type='button';
+            button.textContent=label;
+            button.onclick=()=>{input.value=value;input.oninput()};
+            quick.append(button);
+          }
+          input.before(quick);
+        }
+      }
+      input.oninput();
+      if(sending) action.disabled=true;
+      panel.querySelector('form').onsubmit=e=>{
+        e.preventDefault();
+        if(!bet && !input.value.trim()) {
+          panel.querySelector('#entry-error').textContent='Введите ответ. Одних пробелов недостаточно.';
+          input.focus();
+          return;
+        }
+        submit({action:bet?'bet':'answer',round,value:bet?input.valueAsNumber:input.value.trim()});
+      };
+    } else if(phase==='reading') panel.textContent='Слушаем вопрос. Ждите сигнала ведущего.';
+    else if(phase==='off') panel.textContent='Ведущий ещё не включил игровые кнопки';
+    else panel.textContent=accepted?'Ответ принят':'Ждите следующего вопроса';
+  }
+  setInterval(()=>{
+    if(!deadline) return;
+    const time=panel.querySelector('#remaining');
+    if(time) time.textContent='Осталось '+Math.max(0,Math.ceil((deadline-Date.now())/1000))+' с';
+  },100);
+  leave.onclick=()=>{
+    switchPlayer.returnValue='';
+    switchPlayer.showModal();
+  };
+  switchPlayer.onclose=()=>{
+    if(switchPlayer.returnValue!=='leave' || !token || !playerName) return;
+    sessionStorage.setItem('previous-name',playerName);
+    submit({action:'leave'});
+  };
+  let socket,timer,seq=0,inflight,watchdog;
+  function submit(request) {
+    pending={...request,seq:++seq};
+    if(['buzz','pass','answer','bet'].includes(request.action)) {
+      sending=request.action;
+      const button=panel.querySelector('form button,#buzz');
+      button.disabled=true;
+      const status=panel.querySelector('.status')??button;
+      status.textContent='Отправляем…';
+    }
+    flush();
+  }
+  function flush() {
+    if(!pending || inflight || socket.readyState!==WebSocket.OPEN) return;
+    inflight=pending;
+    pending=null;
+    socket.send(JSON.stringify({token,...inflight}));
+    watchdog=setTimeout(reconnect,4000);
+  }
+  function reconnect() {
+    clearTimeout(timer);
+    clearTimeout(watchdog);
+    if(socket) {
+      socket.onclose=socket.onmessage=socket.onopen=null;
+      socket.close();
+      pending??=inflight;
+      inflight=null;
+    }
+    socket=new WebSocket('ws://'+location.host+'/events/phone');
+    socket.onopen=()=>{
+      // Сначала получить подтверждённое состояние, затем повторять только непринятое действие.
+      socket.send(JSON.stringify({token,seq:0}));
+    };
+    socket.onmessage=event=>{
+      const {ack,...data}=JSON.parse(event.data);
+      connection.hidden=true;
+      if(inflight && ack===inflight.seq) {
+        clearTimeout(watchdog);
+        inflight=null;
+        sending=null;
+        last='';
+      }
+      if(ack===0 && pending && (pending.round!==undefined && pending.round!==data.round ||
+          data.submitted || data.won && pending.action==='buzz' || data.requested && pending.action==='power')) {
+        pending=null;
+        sending=null;
+        last='';
+      }
+      show(data);
+      flush();
+    };
+    socket.onclose=()=>{
+      connection.hidden=false;
+      connection.textContent=sending==='answer'?'Связь прервалась, проверяем ответ…':'Восстанавливаем связь…';
+      timer=setTimeout(reconnect,700);
+    };
+  }
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden) reconnect()});
+  window.addEventListener('online',reconnect);
+  reconnect();
+</script>
+</html>

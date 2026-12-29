@@ -1,0 +1,257 @@
+{
+  "topic": "Маскировка ИИ",
+  "questions": [
+    {
+      "used": true,
+      "q": "«Кратер с отражением». Что зашифровано на рисунке?",
+      "a": "Телескоп",
+      "fact": "Свет звёзд отражается в зеркале на дне круглой шахты. Оно собирает свет для наблюдения за небом.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 1,
+      "after": "quiz-mask-photo-telescope.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:100inchHooker.jpg",
+      "aliases": [
+        "Астрономический телескоп",
+        "Телескоп-рефлектор"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Мир в капле». Что зашифровано на рисунке?",
+      "a": "Микроскоп",
+      "fact": "В капле под объективом можно разглядеть мельчайшие организмы.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 2,
+      "after": "quiz-mask-photo-microscope.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_%28cropped%29.jpg"
+    },
+    {
+      "used": true,
+      "q": "«Музыкальный водопад». Что зашифровано на рисунке?",
+      "a": "Рояль",
+      "fact": "Чёрные и белые клавиши ведут к струнам под поднятой крышкой.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 3,
+      "after": "quiz-mask-photo-piano.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG",
+      "aliases": [
+        "Фортепиано",
+        "Пианино"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Остров звука». Что зашифровано на рисунке?",
+      "a": "Камертон",
+      "fact": "Два металлических зубца вибрируют, создавая звуковые волны.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 4,
+      "after": "quiz-mask-photo-tuning_fork.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg"
+    },
+    {
+      "used": true,
+      "q": "«Дракон и меха». Что зашифровано на рисунке?",
+      "a": "Аккордеон",
+      "fact": "Слева кнопки, справа клавиши, между ними складчатые меха.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 5,
+      "after": "quiz-mask-photo-accordion.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_converter_free-bass_piano-accordion_and_a_Russian_bayan.jpg",
+      "aliases": [
+        "Гармонь",
+        "Баян"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Площадь с тенью». Что зашифровано на рисунке?",
+      "a": "Солнечные часы",
+      "fact": "Тень центрального столба указывает на деления с римскими цифрами.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 6,
+      "after": "quiz-mask-photo-sundial.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MootHallSundial.JPG"
+    },
+    {
+      "used": true,
+      "q": "«Летучие трубы». Что зашифровано на рисунке?",
+      "a": "Музыка ветра",
+      "fact": "Ветер раскачивает подвешенные трубочки. Шарик между ними ударяет по металлу.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 7,
+      "after": "quiz-mask-photo-wind_chime.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wchime.jpg",
+      "aliases": [
+        "Ветряные колокольчики",
+        "Поющие трубочки",
+        "Ветряной колокольчик"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Серебряный дом». Что зашифровано на рисунке?",
+      "a": "Подставка для яйца",
+      "fact": "Яйцо стоит вертикально в чашечке на ножке.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 8,
+      "after": "quiz-detail175.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2007-11-12EierbecherGelbmit_braunem_Ei01.jpg",
+      "aliases": [
+        "Пашотница",
+        "Рюмка для яйца"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Красный склон». Что зашифровано на рисунке?",
+      "a": "Кроссовок",
+      "fact": "Шнурки стягивают края над язычком. Подошва с протектором видна снизу.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 9,
+      "after": "quiz-detail118.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EVD-tenis-050.jpg",
+      "aliases": [
+        "Кроссовки"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Морской дозор». Что зашифровано на рисунке?",
+      "a": "Спасательный жилет",
+      "fact": "Оранжевый жилет со светоотражателями и ремнями держит человека на воде.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 10,
+      "after": "quiz-detail467.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_young_women_wearing_ear_protection_are_driven_to_their_volunteer_destination_via_an_air_boat.jpg",
+      "aliases": [
+        "Жилет для спасения"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Золотые кубики». Что зашифровано на рисунке?",
+      "a": "Чеддер",
+      "fact": "На шпажке чередуются кусочки оранжевого сыра и крекеры.",
+      "picture": "quiz-mask-b34-v1.png",
+      "tile": 11,
+      "after": "quiz-f49.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg",
+      "aliases": [
+        "Сыр чеддер"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Белый водопад». Что зашифровано на рисунке?",
+      "a": "Камамбер",
+      "fact": "Сыр с белой коркой и мягким центром лежит в круглой деревянной коробке.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 0,
+      "after": "quiz-f52.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Camembert_de_Normandie_%28AOP%29_11.jpg",
+      "aliases": [
+        "Сыр камамбер"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Складчатый хребет». Что зашифровано на рисунке?",
+      "a": "Гёдза",
+      "fact": "Край теста собран в складки. Поджаренный японский пельмень подают с соевым соусом.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 1,
+      "after": "quiz-f11.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg",
+      "aliases": [
+        "Японские пельмени"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Мост на шпажке». Что зашифровано на рисунке?",
+      "a": "Сувлаки",
+      "fact": "Небольшие кусочки мяса жарят на шпажке над углями. На заднем плане греческий город.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 2,
+      "after": "quiz-f48.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg",
+      "aliases": [
+        "Греческий шашлык"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Река из масла». Что зашифровано на рисунке?",
+      "a": "Вареники",
+      "fact": "Складки по краю тестяных полумесяцев, растопленное масло и лук.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 3,
+      "after": "quiz-oldf03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg",
+      "aliases": [
+        "Вареник"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Хрустящий храм». Что зашифровано на рисунке?",
+      "a": "Темпура",
+      "fact": "Креветки и овощи покрыты воздушным кляром и обжарены в масле.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 4,
+      "after": "quiz-f26.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+      "aliases": [
+        "Креветки в темпуре"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Дракон над пропастью». Что зашифровано на рисунке?",
+      "a": "Комодский варан",
+      "fact": "Крупная ящерица с мощными лапами, когтями и раздвоенным языком.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 5,
+      "after": "quiz-a18.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg",
+      "aliases": [
+        "Комодский дракон",
+        "Варан"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Молочный луг». Что зашифровано на рисунке?",
+      "a": "Корова",
+      "fact": "На лугу отдыхает пятнистая корова. Рядом бидон для молока.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 6,
+      "after": "quiz-v67.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg",
+      "aliases": [
+        "Бурёнка"
+      ]
+    },
+    {
+      "used": true,
+      "q": "«Песня у реки». Что зашифровано на рисунке?",
+      "a": "Цикада",
+      "fact": "На стволе сидит насекомое с крупными глазами и прозрачными крыльями с сеткой жилок.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 7,
+      "after": "quiz-a07.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cicada_-_Neotibicen_linnei%2C_Woodbridge%2C_Virginia.jpg"
+    },
+    {
+      "used": true,
+      "q": "«Вниз головой». Что зашифровано на рисунке?",
+      "a": "Поползень",
+      "fact": "Птица бежит по стволу головой вниз. Через глаз проходит тёмная полоска.",
+      "picture": "quiz-mask-b35-v1.png",
+      "tile": 8,
+      "after": "quiz-a50.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kleiber_Sitta_europaea-0447.jpg"
+    }
+  ]
+}
