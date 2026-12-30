@@ -92,13 +92,15 @@
     $('setup-help').after(button);
   });
   if(window.quizDesktop?.backup && !localStorage.getItem('quiz-import-notice')) {
-    const note=document.createElement('p');
-    note.textContent='Партии браузера хранятся отдельно. В браузере нажмите «Скачать копию», затем в настройках приложения — «Загрузить партию». ';
+    const note=document.createElement('div');
+    note.className='import-notice';
+    const message=document.createElement('p');
+    message.textContent='Партии браузера хранятся отдельно. В браузере нажмите «Скачать копию», затем в настройках приложения — «Загрузить партию».';
     const dismiss=document.createElement('button');
     dismiss.className='secondary';
     dismiss.textContent='Понятно';
     dismiss.onclick=()=>{localStorage.setItem('quiz-import-notice','yes');note.remove()};
-    note.append(dismiss);
+    note.append(message,dismiss);
     $('setup-rules').after(note);
   }
   window.addEventListener('storage',e=>{
@@ -135,8 +137,7 @@
     if(kind==='topic' && i>=Game.companyId) return '<span class="village-icon">🎄</span>';
     if(kind==='topic' && QUESTIONS[i]?.firstPack) return `<span class="village-icon" aria-hidden="true">${['🏡','🍒','🌾'][i-15]}</span>`;
     if(kind==='topic' && QUESTIONS[i]?.icon) return `<span class="village-icon" aria-hidden="true">${escape(QUESTIONS[i].icon)}</span>`;
-    const file='assets/'+kind+'-'+i+'.webp';
-    return '<img src="'+(window.QUIZ_ASSETS?.[file] || file)+'" alt="">';
+    return '<img src="'+asset(kind+'-'+i+'.webp')+'" alt="">';
   }
   const face = p => image('player',p.avatar);
   const name = p => '<span class="name">'+escape(p.name)+'</span>';
@@ -173,7 +174,7 @@
   }
   $('lights').insertAdjacentHTML('beforeend',lights(0)+lights(3));
 
-  const playlist=window.QUIZ_MUSIC ?? Array.from({length:6},(_,i)=>'assets/music-'+i+'.mp3');
+  const playlist=window.QUIZ_MUSIC ?? Array.from({length:6},(_,i)=>asset('music-'+i+'.mp3'));
   const music=new Audio();
   music.volume=.18;
   let track=0, failedTracks=0;
@@ -321,10 +322,6 @@
     resumeTV=null;
     resume();
     Phones.update({tvPaused:false});
-  }
-  function allowReveal() {
-    return !resumeTV && (!window.quizDesktop || Game.practicing || audience.connected() ||
-      confirm('Ответ увидят все на общем экране. Показать его?'));
   }
   modal.addEventListener('click',e=>{
     if(resumeTV && !e.target.closest('#reconnect,#use-shared')) {
@@ -614,7 +611,7 @@
     for(const [id,pressed] of [['shared-screen',!live],['two-screens',live],['voice',!Phones.enabled()],['mobile',Phones.enabled()]]) {
       $(id).setAttribute('aria-pressed',String(pressed));
     }
-    $('setup-rules').textContent=rulesText()+(Phones.link || window.quizDesktop?'':' Для телефонов откройте «Сервер», нажмите «Запустить» и «Открыть игру».');
+    $('setup-rules').textContent=rulesText()+(Phones.link || window.quizDesktop?'':' Для телефонов запустите «Сервер.bat» в Windows или «Сервер.command» на Mac.');
     $('two-screens').textContent=live?'Ноутбук ведущего и телевизор':Game.state.tvPreferred?'Вернуть телевизор':'Ноутбук ведущего и телевизор';
   }
   $('shared-screen').onclick=useSharedScreen;
@@ -1487,12 +1484,11 @@
 
   function privateAnswer(item) {
     const live=audience.connected();
-    if(!live && !Phones.enabled() && !tvLost) return '';
+    if(!live && !tvLost) return '';
     const answer=`
       <strong>${escape(item.a)}</strong>
       ${item.aliases?.length?'<div>'+item.aliases.map(escape).join(' · ')+'</div>':''}
     `;
-    if(!live && !tvLost) return `<details class="private-answer"><summary>Посмотреть ответ ведущему · Экран отключён</summary>${answer}</details>`;
     return `<aside class="private-answer">
       <small>${icon('lock')}Только ведущему · <span id="tv-status">${live?'На ТВ вопрос':'Экран отключён'}</span></small>
       <div id="host-secret" ${live?'':'hidden'}>${answer}</div>
@@ -1588,18 +1584,12 @@
         misses.size && !review && misses.size<players.length?'Остальные могут отвечать.':
         review && active.autoCheck?'✓ — точное совпадение. Можно пересмотреть ошибку.':'';
       const current=players.find(p=>p.id===active.first);
-      if($('quick-ruling')) {
-        const row=panel.children[players.indexOf(current)];
-        const quick=$('quick-ruling');
-        quick.hidden=!row || active.reading;
-        if(row) {
-          const {gain,loss}=rulingAmounts(current);
+      const status=$('quick-name');
+      if(status) {
+        status.hidden=!current || active.reading;
+        if(current) {
           const power=currentPower(current.id);
-          $('quick-name').textContent=current.name+' отвечает'+(power?' · '+powerLabel(power):'');
-          $('quick-wrong').textContent='Ошибка '+loss;
-          $('quick-right').textContent='Верно '+gain;
-          $('quick-wrong').onclick=()=>row.querySelector('.wrong').click();
-          $('quick-right').onclick=()=>row.querySelector('.right').click();
+          status.textContent=current.name+' отвечает'+(power?' · '+powerLabel(power):'');
         }
       }
     }
@@ -1618,7 +1608,7 @@
     playMusic();
   }
   function asset(file) {
-    return window.QUIZ_ASSETS?.['assets/'+file] || 'assets/'+file;
+    return window.QUIZ_ASSETS?.['assets/'+file] || (window.QUIZ_MEDIA_ROOT || '')+'assets/'+file;
   }
   function filmQuote(item) {
     return '<blockquote class="film-quote">«'+escape(item.quote)+'»</blockquote>';
@@ -1707,6 +1697,7 @@
     if(!active || tvLost || active.revealed || id!==active.first) return;
     const power=availablePower(id);
     if(!power) return;
+    active.preselected=false;
     const clue=clueFor(power,active.item.a);
     active.actions.push({id,power});
     active.clues.set(id,clue);
@@ -1742,13 +1733,11 @@
     const power=currentPower(first);
     if(!power) return;
     const used=actions.some(a=>a.id===first);
-    if(Phones.enabled()) {
-      panel.innerHTML=`<p class="power-result sent">
-        <span>${powerLabel(power)}</span><b>${used?'На телефоне':'⚡ '+Game.powerCount(first)}</b>
-      </p>`;
-    } else if(used) {
-      const result=escape(active.clues.get(first)).replace(/•+/g,'<i>$&</i>');
-      panel.innerHTML=`<p class="power-result"><span>${powerLabel(power)}</span><b>${result}</b></p>`;
+    if(used) {
+      const phones=Phones.enabled();
+      const result=phones && !audience.connected()?'На телефоне':
+        escape(active.clues.get(first)).replace(/•+/g,'<i>$&</i>');
+      panel.innerHTML=`<p class="power-result${phones?' sent':''}"><span>${powerLabel(power)}</span><b>${result}</b></p>`;
     } else {
       panel.innerHTML=`<button class="secondary power-card" data-power="${power}">
         ${powerCard(power)}<span class="power-left" title="Осталось применений">⚡ ${Game.powerCount(first)}</span>
@@ -1834,6 +1823,7 @@
     const misses=new Set();
     const phones=Phones.enabled();
     const direct=audience.connected() || phones || tvLost;
+    const directScore=direct && !phones;
     const autoCheck=!direct && checkOnOneScreen;
     const chooseResponder=!direct && !autoCheck && players.length>1 && (Game.state.powers || Game.state.rotation);
     // После зачёта Game уже знает следующего игрока. В карточке оставляем автора выбора этого вопроса.
@@ -1846,11 +1836,18 @@
     const seat=Game.firstSeat(key);
     active.exclusive=players.some(p=>p.id===seat)?seat:null;
     active.reading=Game.state.readFirst || blitz && item.q.length>120;
-    if(active.exclusive && !Phones.enabled()) active.first=active.exclusive;
-    if(players.length===1 && !Phones.enabled()) active.first=players[0].id;
+    if(!phones) {
+      if(active.exclusive) active.first=active.exclusive;
+      else if(players.length===1) active.first=players[0].id;
+      else if(!direct && !pending && players.includes(chooser)) {
+        active.first=chooser.id;
+        // Первая нажатая цифра по-прежнему может выбрать другого отвечающего.
+        active.preselected=true;
+      }
+    }
     if(pending?.clues) {
       active.clues=new Map(pending.clues);
-      if(!Phones.enabled()) active.first=pending.clues.at(-1)[0];
+      if(!phones) active.first=pending.clues.at(-1)[0];
     } else if(pending) {
       const known=id=>rules.responders.includes(id);
       active.misses=new Set(pending.misses.filter(known).slice(0,singleAttempt?1:players.length));
@@ -1863,7 +1860,7 @@
     const guide=Game.state.tutorial && (!Game.journal.length || rules.type && !Game.journal.some(t=>t.type));
     const guideText=rules.type?players.map(p=>escape(p.name)+' '+escape(rulingAmounts(p).gain)+' / '+rulingAmounts(p).loss).join(' · '):
       'Отметьте ошибку или засчитайте ответ. Ошибку можно снять.';
-    const askResponder=chooseResponder || direct && Game.state.powers;
+    const askResponder=direct && Game.state.powers;
     openPanel('round'+(direct?' host-layout':'')+(tvLost?' disconnected':''),`
       <div class="question-side">
       ${meta}
@@ -1887,9 +1884,10 @@
       </div>
       ${active.reading && Game.state.readFirst?'<button id="start-answers" class="primary">Можно отвечать</button>':''}
       ${active.exclusive?'<button id="pass-seat" class="secondary">Пас</button>':''}
-      ${phones?'<div id="quick-ruling" hidden><strong id="quick-name"></strong><button id="quick-wrong"></button><button id="quick-right"></button></div>':''}
+      ${phones?'<strong id="quick-name" hidden></strong>':''}
       ${guide?'<div id="guide">'+guideText+' <button id="hide-guide" class="ghost">Убрать подсказки</button></div>':''}
-      ${chooseResponder?`<div class="responders turn-controls" role="group" aria-label="Кто отвечает?">
+      ${chooseResponder?`<h3 id="turn-label">Кто отвечает? <span id="power-prompt" hidden>Нажмите на имя, чтобы увидеть способность</span></h3>
+      <div class="responders turn-controls" role="group" aria-labelledby="turn-label">
         ${players.map(p=>`<button aria-pressed="false">${face(p)+name(p)}${icon('close')}</button>`).join('')}
       </div>`:''}
       ${direct?`<div id="host-rulings" role="group" aria-label="Оценка ответов"></div>
@@ -1910,8 +1908,8 @@
         </div>
       </div>`:chooseResponder?`<button class="ghost" id="mark-error" disabled>Ошибка</button>`:missPanel(players,singleAttempt)}
       ${chooseResponder?'<small id="attempt-info" role="status"></small>':''}
-      ${direct?'<button class="secondary" id="manual-review">Сверить ответы</button>':''}
-      <button class="${autoCheck?'ghost':direct?'secondary':'primary'}" id="reveal">${direct?'Никто не угадал · показать ответ':'Показать ответ'}</button>
+      ${directScore?'<button class="secondary" id="manual-review">Сверить ответы</button>':''}
+      <button class="${autoCheck?'ghost':directScore?'secondary':'primary'}" id="reveal">${directScore?'Никто не угадал · показать ответ':'Показать ответ'}</button>
       </div>`);
     if($('hide-guide')) $('hide-guide').onclick=()=>{
       Game.settings({tutorial:false});
@@ -1928,8 +1926,10 @@
       buttons.forEach((button,i)=>button.onclick=()=>{
         const {id}=players[i];
         if(misses.has(id)) misses.delete(id);
-        else active.first=id;
-        $('attempt-info').textContent='';
+        else {
+          active.first=id;
+          active.preselected=false;
+        }
         active.updateBuzz();
         active.refresh?.();
       });
@@ -1939,10 +1939,9 @@
         if(active.exclusive) releaseSeat();
         flash(false);
         active.updateBuzz();
-        $('attempt-info').textContent=singleAttempt?'Общая попытка использована.':misses.size<players.length?'Остальные могут отвечать.':'Попытки закончились.';
       };
       active.updateBuzz=()=>{
-        if(misses.has(active.first)) active.first=null;
+        if(misses.has(active.first) || singleAttempt && misses.size) active.first=null;
         const assigned=phones && rules.type && players.length===1;
         if(phones && !active.first) openBuzz();
         updatePowers();
@@ -1955,7 +1954,13 @@
           button.setAttribute('aria-pressed',String(player===first));
           button.title=missed?'Снять отметку об ошибке':'Выбрать отвечающего';
         });
+        const ended=misses.size>0 && (singleAttempt || misses.size===players.length);
         if(markError) {
+          $('turn-label').hidden=active.reading || ended;
+          $('power-prompt').hidden=!!first || !players.some(p=>availablePower(p.id));
+          const names=players.filter(p=>misses.has(p.id)).map(p=>p.name);
+          const errors=names.length?(names.length===1?'Ошибка — ':'Ошибки — ')+names.join(', ')+'.':'';
+          $('attempt-info').textContent=errors+(errors && !ended && !first?' Остальные могут отвечать.':'');
           markError.disabled=!first || active.reading;
           const immune=active.actions.some(a=>a.id===active.first && a.power==='immune');
           const shield=surprises && (first?.shields || rules.type==='shield' && first?.id===rules.ownerId);
@@ -1964,7 +1969,6 @@
         $('clear-buzz').hidden=!first || assigned || !!active.exclusive || !phones;
         $('first-response').replaceChildren();
 
-        const ended=misses.size && (singleAttempt || misses.size===players.length);
         const current=first??players.find(p=>p.id===active.exclusive);
         if(current && !active.reading) $('first-response').insertAdjacentHTML('beforeend',face(current));
         $('first-response').append(active.reading?'Слушаем вопрос':current?'Отвечает '+current.name:ended?'Попытки закончились':
@@ -1982,8 +1986,8 @@
       $('restart').disabled=true;
       $('first-response').textContent='Слушаем вопрос';
     }
-    $('reveal').onclick=()=>reveal(direct?null:undefined);
-    if(autoCheck) setupCheck(players,singleAttempt,chooserId);
+    $('reveal').onclick=()=>reveal(directScore?null:undefined);
+    if(autoCheck) setupCheck(players,singleAttempt);
     else if(direct) hostRulings(singleAttempt);
     else if(!chooseResponder) setupMisses(players,singleAttempt);
     setupMedia(item);
@@ -2027,6 +2031,7 @@
       picker.add(new Option('Кто отвечает?', ''));
       players.forEach(p=>picker.add(new Option(p.name,p.id)));
       picker.onchange=()=>{
+        active.preselected=false;
         active.first=picker.value || null;
         refresh();
       };
@@ -2062,7 +2067,7 @@
     const review=!!rules.penalty && answers.length>1 && matches.length>0;
     return {matches,review};
   }
-  function setupCheck(players,singleAttempt,chooserId) {
+  function setupCheck(players,singleAttempt) {
     const {misses,guesses,blitz,seconds}=active;
     const buttons=[...modal.querySelectorAll('.responders button')];
     const input=$('guess'), feedback=$('feedback'), pass=$('pass');
@@ -2141,7 +2146,7 @@
       }
     };
     active.select=select;
-    select(players.length===1 ? players[0] : players.find(p=>p.id===(active.first??chooserId)));
+    select(players.find(p=>p.id===active.first));
     if(selected && matchMedia('(pointer: fine)').matches) input.focus({preventScroll:true});
   }
   function tick() {
@@ -2198,7 +2203,7 @@
     label($('pause'),'Продолжить');
   }
   function reveal(winner) {
-    if(!active || active.reading || active.revealed || ($('reveal') && !allowReveal())) return;
+    if(!active || active.reading || active.revealed || ($('reveal') && resumeTV)) return;
     endPause();
     clearInterval(timerId);
     modal.querySelector('video')?.pause();
@@ -2216,7 +2221,7 @@
     const names=ids=>players.filter(p=>ids?.includes(p.id)).map(p=>escape(p.name)).join(', ');
     openPanel('round answer',`
       ${meta}
-      ${active.direct?'<small id="tv-answer-status">'+(audience.connected()?'На ТВ ответ':'Экран отключён')+'</small>':''}
+      ${(audience.connected() || tvLost)?'<small id="tv-answer-status">'+(audience.connected()?'На ТВ ответ':'Экран отключён')+'</small>':''}
       ${giftNote({...rules,value})}
       <h2 id="heading">${escape(item.a)}</h2>
       ${media(item,true)}
@@ -2360,10 +2365,11 @@
   document.addEventListener('keydown',e=>{
     if(resumeTV || !active || active.reading || e.altKey || e.ctrlKey || e.metaKey || e.repeat) return;
     if(e.target.closest('input') || e.isComposing) return;
-    if(!Phones.enabled() && !active.revealed && active.updateBuzz && !active.first && /^[1-8]$/.test(e.key)) {
+    if(!Phones.enabled() && !active.revealed && active.updateBuzz && (!active.first || active.preselected) && /^[1-8]$/.test(e.key)) {
       const {players,singleAttempt}=Game.state;
       const id=players[Number(e.key)-1]?.id;
       if((!active.exclusive || active.exclusive===id) && active.players.some(p=>p.id===id) && !active.misses.has(id) && !(singleAttempt && active.misses.size)) {
+        active.preselected=false;
         active.first=id;
         active.updateBuzz();
         active.refresh?.();
@@ -2438,7 +2444,7 @@
         <canvas aria-label="QR-код для игроков"></canvas>
         <p>${escape(Phones.link)}</p><p id="connected-players"></p>
         ${Game.state.phones?'':'<button class="primary" id="enable-phones">Включить игровые кнопки</button>'}`:
-        '<p>Откройте «Сервер» в папке игры, нажмите «Запустить» и «Открыть игру». В новом окне включите игровые кнопки и покажите QR-код.</p>'}
+        '<p>В папке игры откройте «Сервер.bat» в Windows или «Сервер.command» на Mac. Если появится окно сервера, нажмите «Запустить» и «Открыть игру». В браузере включите игровые кнопки и покажите QR-код.</p>'}
       <button class="primary" id="phone-done">К настройкам</button>`);
     $('phone-done').onclick=settings;
     if(!Phones.link) return;
@@ -3052,7 +3058,7 @@
     timerId=setInterval(countdown,100);
     countdown();
     $('final-answer').onclick=()=>{
-      if(!allowReveal()) return;
+      if(resumeTV) return;
       stopClip();
       Game.revealFinalAnswer();
       showFinale();
@@ -3255,7 +3261,7 @@
       const withImages=!!window.quizDesktop || location.protocol!=='file:' || !!window.QUIZ_ASSETS;
       const portraits=withImages ? all.map(p=>{
         const img=new Image();
-        img.src=window.QUIZ_ASSETS?.['assets/player-'+p.avatar+'.webp'] || 'assets/player-'+p.avatar+'.webp';
+        img.src=asset('player-'+p.avatar+'.webp');
         return img;
       }) : [];
       const logo=document.querySelector('h1 img');

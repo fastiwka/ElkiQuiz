@@ -127,7 +127,7 @@ window.Phones = (() => {
     if(desktop) {
       desktop.onChange(refresh);
       setInterval(()=>{if(server) desktop.pulse?.()},1800);
-    } else connectSocket();
+    }
     window.addEventListener('pagehide',()=>{
       if(viewing || !server) return;
       if(desktop) return void desktop.sendHost({page,release:true}).catch(()=>{});
@@ -149,7 +149,11 @@ window.Phones = (() => {
       }
       return !!server;
     },
-    configure(options){ roster=options },
+    configure(options){
+      roster=options;
+      // При загрузке из папки сокет может открыться раньше app.js.
+      if(server && !desktop && !socket) connectSocket();
+    },
     usePaper(ids){
       // Не меняем номер этапа. Другие игроки могут в этот момент отправлять ответ.
       paper=[...ids];

@@ -14,12 +14,9 @@ function fail(message) {
   report({type:'error',message});
   process.exitCode=1;
 }
-if(require.main===module && (!fs.existsSync(__dirname+'/node_modules/qrcode-terminal/vendor/QRCode/index.js') || !fs.existsSync(__dirname+'/node_modules/ws/index.js'))) {
-  fail('Нужны пакеты qrcode-terminal и ws. Запустите установку через npm ci --omit=dev.');
-  return;
-}
-const {WebSocketServer,WebSocket}=require('ws');
-const QRCode = require('qrcode-terminal/vendor/QRCode');
+const portable=require.main===module && process.argv.includes('--folder');
+const {WebSocketServer,WebSocket}=portable?require('./runtime/ws'):require('ws');
+const QRCode=portable?require('./runtime/qrcode-terminal/vendor/QRCode'):require('qrcode-terminal/vendor/QRCode');
 
 let preparation;
 async function prepareGame() {
@@ -39,7 +36,7 @@ function localAddresses() {
     .map(n=>n.address);
 }
 
-async function startServer({embedded=false,phoneFile=__dirname+'/phone.html',onChange=()=>{},port=embedded?0:Number(process.env.PORT || 8080),
+async function startServer({embedded=false,folder=portable,phoneFile=__dirname+'/phone.html',onChange=()=>{},port=embedded?0:Number(process.env.PORT || 8080),
   addresses=localAddresses(),address=process.env.QUIZ_IP || addresses[0]}={}) {
   if(!address) throw Error('Подключите компьютер к Wi-Fi и попробуйте снова.');
   if(!Number.isInteger(port) || port<(embedded?0:1) || port>65535) throw Error('Укажите порт от 1 до 65535.');
@@ -210,6 +207,7 @@ async function startServer({embedded=false,phoneFile=__dirname+'/phone.html',onC
       submitted:phase==='rehearsal'?checks.has(id):phase==='bets'?bets.has(id):answers.has(id)};
   }
 
+  const serveFolder=folder && !embedded && require('./folder-server.cjs')();
   const files = {'/play':'phone.html','/':'Ёлки-квиз.html'};
   const server=http.createServer(async (req,res)=>{
     res.setHeader('Cache-Control','no-store');
@@ -219,18 +217,19 @@ async function startServer({embedded=false,phoneFile=__dirname+'/phone.html',onC
       res.end(JSON.stringify(obj));
     };
     try {
+      if (local && serveFolder && req.method==='GET' && serveFolder(req,res)) return;
       if (req.method==='GET' && files[req.url] && (local || req.url==='/play')) {
         res.setHeader('Content-Type','text/html; charset=utf-8');
         if (req.url==='/play') return res.end(fs.readFileSync(phoneFile));
         try {
-          await prepareGame();
+          if(!serveFolder) await prepareGame();
         } catch(error) {
           const message='Не удалось подготовить игру. '+(error.stderr || error.message);
           report({type:'error',message});
           res.writeHead(500,{'Content-Type':'text/plain; charset=utf-8'});
           return res.end(message);
         }
-        const html=fs.readFileSync(__dirname+'/Ёлки-квиз.html','utf8');
+        const html=fs.readFileSync(__dirname+(serveFolder?'/index.html':'/Ёлки-квиз.html'),'utf8');
         return res.end(html.replace('</head>','<script>window.PHONE_SERVER='+JSON.stringify({link,qr:qr.modules,key:hostKey})+'</script></head>'));
       }
       if (req.method!=='POST' || !['/phone','/host'].includes(req.url) || (req.url==='/host' && !local) ||

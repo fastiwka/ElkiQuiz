@@ -2,17 +2,28 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="application-version" content="0.1.4">
+  <meta name="application-version" content="0.1.8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#061444">
   <title>Ёлки-квиз — новогодняя игра для компании</title>
-  <link rel="icon" href="assets/topic-0.webp">
   <link rel="stylesheet" href="style.css">
-  <script defer src="questions.js"></script>
-  <script defer src="game.js"></script>
-  <script defer src="audience.js"></script>
-  <script defer src="phones.js"></script>
-  <script defer src="app.js"></script>
+  <style id="media-style" media="not all">
+    @font-face {
+      font-family: Rubik;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url(assets/rubik-latin.woff2) format('woff2');
+    }
+    @font-face {
+      font-family: Rubik;
+      font-weight: 400 900;
+      font-display: swap;
+      src: url(assets/rubik-cyrillic.woff2) format('woff2');
+      unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+    }
+    :root { --winter: url(assets/winter.webp) }
+  </style>
+  <link rel="icon" data-href="assets/topic-0.webp">
 </head>
 <body>
   <div id="lights">
@@ -25,7 +36,7 @@
         <button class="tool people" id="players" data-icon="people"><span>Игроки</span></button>
         <button class="tool people" id="change" hidden></button>
       </div>
-      <h1><img src="assets/logo.webp" alt="Ёлки-квиз"></h1>
+      <h1><img data-src="assets/logo.webp" alt="Ёлки-квиз"></h1>
       <div class="tools">
         <button class="tool" id="tv" data-icon="tv" aria-label="Два экрана" title="Два экрана" aria-haspopup="dialog"></button>
         <button class="tool" id="surprise-menu" data-icon="present" aria-label="Сюрпризы" aria-haspopup="dialog"></button>
@@ -122,5 +133,58 @@
   <dialog id="modal" aria-labelledby="heading"></dialog>
   <div id="toast" role="status"></div>
   <noscript>Для игры включите JavaScript в браузере.</noscript>
+  <!-- folder-start -->
+  <style id="loading-style">main, #lights { visibility: hidden }</style>
+  <aside id="loading" role="status" style="position:fixed;inset:30% 8% auto;text-align:center">
+    Загружаем вопросы…
+  </aside>
+  <script>
+    // Обычные скрипты работают с file:// без сервера и доступа к сети.
+    const loading = document.getElementById('loading');
+    function loadScript(src) {
+      return new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.onload = resolve;
+        script.onerror = reject;
+        script.src = src;
+        document.head.append(script);
+      });
+    }
+    async function launch() {
+      const roots = [''];
+      if (location.protocol === 'file:' && !window.quizDesktop) {
+        for (const dir of ['ElkiQuiz-Media-main/', 'ElkiQuiz-Media/']) {
+          roots.push(dir, '../' + dir);
+        }
+      }
+      const logo = document.querySelector('h1 img');
+      for (const root of roots) {
+        try {
+          await new Promise((resolve, reject) => {
+            logo.onload = resolve;
+            logo.onerror = reject;
+            logo.src = root + logo.dataset.src;
+          });
+          await loadScript(root + 'questions.js');
+        } catch { continue }
+        if (!window.QUESTIONS?.length || !window.PRACTICE?.length) break;
+        window.QUIZ_MEDIA_ROOT = root;
+        const style = document.getElementById('media-style');
+        style.textContent = style.textContent.replaceAll('assets/', root + 'assets/');
+        style.media = 'all';
+        const icon = document.querySelector('link[rel=icon]');
+        icon.href = root + icon.dataset.href;
+        for (const file of ['game.js', 'audience.js', 'phones.js', 'app.js']) await loadScript(file);
+        document.getElementById('loading-style').remove();
+        loading.remove();
+        return;
+      }
+      loading.innerHTML = '<h2>Не найдены материалы игры</h2><p>Распакуйте свежий архив ElkiQuiz-Media. Положите папку ElkiQuiz-Media-main рядом с ElkiQuiz-main и обновите страницу.</p><p>Если объединили папки, проверьте, что questions.js и папка assets лежат рядом с index.html.</p>';
+    }
+    launch().catch(() => {
+      loading.textContent = 'Не удалось открыть игру. Распакуйте архив ElkiQuiz целиком и снова откройте index.html.';
+    });
+  </script>
+  <!-- folder-end -->
 </body>
 </html>

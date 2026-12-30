@@ -302,10 +302,26 @@ test('В «Меме без подписи» все 426 заданий разли
   assert.equal(new Set(keys).size,rows.length);
 });
 
-test('В «Угадай по звуку» до конца набора 27 нет повторов вопроса с тем же ответом', () => {
-  const rows=bank[26].packs.slice(0,27).flat();
-  const keys=rows.map(({q,a})=>q+'\n'+a);
-  assert.equal(new Set(keys).size,rows.length);
+test('В «Угадай по звуку» уникальны вопросы, ответы и записи, включая финал', () => {
+  const {createHash}=require('node:crypto');
+  const {packs,finale}=bank[26];
+  assert.equal(packs.length,71);
+  assert.equal(finale.length,20);
+  const rows=[...packs.flat(),...finale];
+  const normalized=text=>text.normalize('NFC').toLowerCase().replaceAll('ё','е').replace(/[^\p{L}\p{N}]/gu,'');
+  const questions=new Set(), answers=new Set(), recordings=new Set();
+  for(const item of rows) {
+    const question=normalized(item.q), answer=normalized(item.a);
+    assert(!questions.has(question),'Повтор вопроса — '+item.q);
+    assert(!answers.has(answer),'Повтор ответа — '+item.a);
+    questions.add(question);
+    answers.add(answer);
+    const bytes=fs.readFileSync(require('node:path').join(__dirname,'assets',item.audio));
+    const hash=createHash('sha256').update(bytes).digest('hex');
+    assert(bytes.length && !recordings.has(hash),'Пустая или повторная запись — '+item.audio);
+    recordings.add(hash);
+    for(const url of [item.source,...(item.additionalSources??[])]) assert.match(url,/^https:\/\//);
+  }
 });
 
 test('В «Маскировке ИИ» уникальны вопросы, рисунки, оригиналы и ответы, включая финал', () => {

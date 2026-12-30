@@ -99,7 +99,7 @@ test('Electron — запуск, подключение игрока и закр
     });
     await page.reload();
     assert.equal(await page.locator('body').getAttribute('data-quality'),'reduced');
-    await page.evaluate(()=>{window.confirm=()=>true});
+    await page.evaluate(()=>{window.confirm=()=>{throw Error("Лишнее подтверждение ответа")}});
     for(let i=0;i<6;i++) {
       await page.locator('.cell:enabled').first().click();
       await page.click('#reveal');

@@ -90,7 +90,13 @@ async function openGame() {
   if(local) {
     const cache=path.join(app.getPath('userData'),'local-game');
     const cachedIndex=path.join(cache,'index.html');
-    await require('./source-picker.cjs')(host,worker,prepare,cache,require('../package.json').quizSource);
+    const source=require('../package.json').quizSource;
+    try {
+      if(await require('./upgrade.cjs')(app,host,source)) return;
+    } catch(error) {
+      await dialog.showMessageBox(host,{type:'warning',message:'Не удалось установить новую версию',detail:error.message});
+    }
+    await require('./source-picker.cjs')(host,worker,prepare,cache,source);
     if(fs.existsSync(cachedIndex) && fs.existsSync(path.join(cache,'stamp'))) {
       index=cachedIndex;
       phoneFile=path.join(cache,'phone.html');

@@ -9,6 +9,12 @@ release-info.json
 /Ёлки-квиз.html
 /Ёлки-квиз.zip
 
-# Фиксированный набор из ElkiQuiz-Media
+# Материалы из ElkiQuiz-Media и их рабочая копия
 /assets/
+/bank/
+/finale/
+/practice/
+/questions.js
+/FINAL.md
+/ElkiQuiz-Media*/
 /.assemble-*/

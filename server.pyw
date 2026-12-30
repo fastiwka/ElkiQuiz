@@ -145,7 +145,7 @@ class ServerWindow:
         self.log.configure(state="disabled")
 
     def start(self):
-        node = shutil.which("node")
+        node = os.environ.get("QUIZ_NODE") or shutil.which("node")
         if not node:
             self.write("Установите Node.js LTS с nodejs.org и снова откройте сервер.")
             return
@@ -156,7 +156,7 @@ class ServerWindow:
             env["QUIZ_IP"] = self.ip.get()
         try:
             self.process = subprocess.Popen(
-                [node, "server.cjs", "--gui"], cwd=ROOT, env=env, stdin=subprocess.PIPE,
+                [node, "server.cjs", "--folder", "--gui"], cwd=ROOT, env=env, stdin=subprocess.PIPE,
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8",
                 errors="replace", creationflags=CREATE_FLAGS)
         except OSError as error:

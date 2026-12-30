@@ -4,6 +4,7 @@
     "test": "node --test game.test.cjs server.test.cjs",
     "test:browser": "node pack.cjs && node browser-check.cjs Ёлки-квиз.html && node scenarios.cjs Ёлки-квиз.html",
     "desktop": "electron .",
+    "test:folders": "node --test folder-check.cjs",
     "test:files": "node pack.cjs --desktop --if-changed && node browser-check.cjs index.html && node scenarios.cjs index.html",
     "test:desktop": "node --test desktop-check.cjs",
     "test:latency": "node latency.cjs",
@@ -16,6 +17,7 @@
     "verify:release": "node verify-release.cjs"
   },
   "devDependencies": {
+    "@napi-rs/image": "^1.17.1",
     "electron": "45.8.2",
     "electron-builder": "26.18.0",
     "playwright": "1.62.1"
@@ -28,7 +30,7 @@
   "name": "novogodnyaya-igra",
   "productName": "Ёлки-квиз",
   "main": "desktop/main.cjs",
-  "version": "0.1.4",
+  "version": "0.1.8",
   "description": "Новогодняя викторина для компании",
   "author": "Ёлки-квиз"
 }

@@ -86,7 +86,7 @@ async function checkAudience(browser,url,errors) {
   assert(!(await tv.innerText('body')).includes(item.a));
   assert.match(await host.locator('button.ruling-name').first().innerText(),/По краям/);
   await click('button.ruling-name');
-  assert.equal(await host.locator('#quick-ruling').count(),0);
+  assert.equal(await host.locator('#quick-name').count(),0);
   assert.equal(await host.innerText('#first-response:visible'),'Отвечает Аня');
   assert.equal(await host.innerText('#host-rulings .buzzed .name'),'Аня');
   assert.equal(await tv.locator('#first-response,.buzz').count(),0);

@@ -158,18 +158,25 @@ function prepareAssets(mediaFiles) {
     if(/^music-\d+\.mp3$/.test(file)) music.push('assets/'+file);
   }
   const images=[...mediaFiles].sort().map(file=>'assets/'+file);
-  for(const [,file] of read('style.css').matchAll(/url\((assets\/[^)]+)\)/g)) fs.accessSync(path.join(root,file));
+  for(const [,file] of (read('style.css')+read('index.html')).matchAll(/url\((assets\/[^)]+)\)/g)) fs.accessSync(path.join(root,file));
   return {images,music};
 }
 
-function standalone(source,assets) {
-  const images=Object.fromEntries(assets.images.map(file=>[file,uri(file)]));
+function standalone(source,assets,Transformer) {
+  function imageUri(file) {
+    if(!Transformer || !file.endsWith('.png')) return uri(file);
+    const png=fs.readFileSync(path.join(root,file));
+    const webp=new Transformer(png).webpSync(90);
+    return 'data:image/webp;base64,'+webp.toString('base64');
+  }
+  const images=Object.fromEntries(assets.images.map(file=>[file,imageUri(file)]));
   const music=assets.music.map(uri);
-  const css=read('style.css').replace(/url\((assets\/[^)]+)\)/g,(_,file)=>'url('+uri(file)+')');
+  const embedCSS=text=>text.replace(/url\((assets\/[^)]+)\)/g,(_,file)=>'url('+uri(file)+')');
   const code=[source,...scripts.slice(1).map(read)].join('\n');
-  return read('index.html').replace(/  <script defer.*\n/g,'')
+  return embedCSS(read('index.html').replace(/  <!-- folder-start -->[\s\S]*?<!-- folder-end -->\n/,''))
+    .replace(' media="not all"','').replace('data-src=', 'src=').replace('data-href=', 'href=')
     .replace(/"((?:assets\/).*?\.webp)"/g,(_,file)=>'"'+(images[file]||uri(file))+'"')
-    .replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+css+'</style>')
+    .replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+embedCSS(read('style.css'))+'</style>')
     .replace('</body>',()=>'<script>window.QUIZ_ASSETS='+JSON.stringify(images)+';\nwindow.QUIZ_MUSIC='+JSON.stringify(music)+';\n'+code.replace(/<\/script/gi,'<\\/script')+'</script>\n<!--\n'+read('assets/Rubik-OFL.txt')+'\n-->\n</body>');
 }
 
@@ -196,9 +203,14 @@ function build({web=true,ifChanged=true,progress=()=>{}}={}) {
   const updateBank=!ifChanged || bank!==saved.bank || !fs.existsSync(questions) ||
     saved.questions!==fingerprint(['questions.js']);
   const updateAssets=!ifChanged || resources!==saved.resources;
+  let Transformer;
+  if(web) {
+    try { Transformer=require('@napi-rs/image').Transformer }
+    catch { progress('Модуль WebP недоступен. Проверьте установку Node.js и выполните npm ci.') }
+  }
   const inputs=web && bank+resources+fingerprint(interfaceFiles);
   const pack=web && (!ifChanged || inputs!==saved.inputs || !fs.existsSync(output) ||
-    saved.size!==fs.statSync(output).size || !fs.existsSync(guide));
+    saved.size!==fs.statSync(output).size || !fs.existsSync(guide) || (Transformer && !saved.webp));
   if(!updateBank && !updateAssets && !pack) return false;
   if(updateBank) progress('Готовим новые вопросы…');
   if(updateAssets && !updateBank) progress('Обновляем иллюстрации…');
@@ -206,9 +218,10 @@ function build({web=true,ifChanged=true,progress=()=>{}}={}) {
   if(updateAssets && updateBank) progress('Обновляем иллюстрации…');
   const assets=prepareAssets(result.mediaFiles);
   if(pack) {
-    replaceFile(output,standalone(result.source,assets));
+    progress(Transformer?'Сжимаем PNG в WebP…':'Встраиваем исходные PNG…');
+    replaceFile(output,standalone(result.source,assets,Transformer));
     replaceFile(guide,result.guide);
-    Object.assign(saved,{inputs,size:fs.statSync(output).size});
+    Object.assign(saved,{inputs,size:fs.statSync(output).size,webp:!!Transformer});
   }
   if(updateBank) replaceFile(questions,result.source);
   replaceFile(buildInfo,JSON.stringify({...saved,bank,resources,questions:fingerprint(['questions.js'])}));

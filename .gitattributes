@@ -1,0 +1,5 @@
+*.bat text eol=crlf
+*.command text eol=lf
+*.gz binary
+*.exe binary
+/runtime/** -text
